@@ -627,11 +627,33 @@ const lectures = [
     durationAr: "ثلاث ساعات تدريبية", durationEn: "3 Training Hours",
     sectionsAr: "شرح + مراجعة بـ 4 أنماط + اختبار مقيّم + لوحة تحكم",
     sectionsEn: "Full explanation + 4 review types + quiz + dashboard"
+  },
+  {
+    status: "available",
+    isBuiltIn: true,
+    titleAr: "المحاضرة التاسعة: إدارة التغيير في القطاع الصحي — النماذج الشهيرة وكيف نطبّقها في المستشفى",
+    titleEn: "Lecture 9: Change Management in Healthcare — Key Models and How to Apply Them",
+    descAr: "وحدة تطبيقية تغطي الفرق بين التغيير والانتقال (Bridges)، خصوصية القطاع الصحي في مقاومة التغيير، نموذج Lewin الثلاثي وتحليل المجال القوي، خطوات Kotter الثماني، نموذج ADKAR التشخيصي على مستوى الفرد، مراحل الانتقال النفسي عند Bridges ومنحنى Kübler-Ross، نموذج Rogers لانتشار الابتكارات، أدوات مكمّلة (نموذج IHI للتحسين، تحليل أصحاب المصلحة، McKinsey 7S، مناصرو التغيير)، التعامل مع أسباب المقاومة الخمسة، وخريطة طريق متكاملة تربط كل نموذج بالسؤال الذي يجيب عنه.",
+    descEn: "A practical module covering the Change-vs-Transition distinction (Bridges), why healthcare resists change differently, Lewin's three-stage model and Force Field Analysis, Kotter's eight steps, the individual-level diagnostic ADKAR model, Bridges' psychological transition stages and the Kübler-Ross change curve, Rogers' Diffusion of Innovations, complementary tools (the IHI Model for Improvement, stakeholder analysis, McKinsey 7S, change champions), handling the five root causes of resistance, and an integrated roadmap linking each model to the question it answers.",
+    durationAr: "ثلاث ساعات تدريبية", durationEn: "3 Training Hours",
+    sectionsAr: "شرح + مراجعة بـ 4 أنماط + اختبار مقيّم + لوحة تحكم",
+    sectionsEn: "Full explanation + 4 review types + quiz + dashboard"
+  },
+  {
+    status: "available",
+    isBuiltIn: true,
+    titleAr: "المحاضرة العاشرة: إدارة النزاعات — مقاربات خفض التصعيد في خلافات العاملين بالمجال الطبي",
+    titleEn: "Lecture 10: Conflict Management — De-escalation Approaches for Staff Disagreements in Healthcare",
+    descAr: "وحدة تطبيقية تغطي خصوصية الخلاف في المؤسسات الصحية والمستويات الثلاثة للنزاع (مهني عادي، سلوك مُقوِّض، نزاع يمس سلامة المريض)، نموذج Glasl التصاعدي بمستوياته الثلاثة، أساليب Thomas-Kilmann الخمسة في السياق الطبي والقاعدة الذهبية عند مساس سلامة المريض، خمس خطوات لخفض التصعيد مع أداة DESC من حزمة TeamSTEPPS، الانتقال من المواقف إلى المصالح وفق Fisher وUry، ثلاثة سيناريوهات طبية محلولة بالتفصيل، وقنوات المعالجة المناسبة لكل حالة.",
+    descEn: "A practical module covering why conflict in healthcare organizations is distinct and the three conflict levels (ordinary professional disagreement, undermining behavior, patient-safety-related conflict), Glasl's escalation model across three tiers, the five Thomas-Kilmann styles in a clinical context and the golden rule when patient safety is involved, five steps to de-escalate with the TeamSTEPPS DESC tool, moving from positions to interests per Fisher & Ury, three fully worked clinical scenarios, and the appropriate escalation channel for each case type.",
+    durationAr: "ساعتان ونصف تدريبية", durationEn: "2.5 Training Hours",
+    sectionsAr: "شرح + مراجعة بـ 4 أنماط + اختبار مقيّم + لوحة تحكم",
+    sectionsEn: "Full explanation + 4 review types + quiz + dashboard"
   }
 ];
 
-// المحاضرات من 9 إلى 25: محجوبة العناوين والمرفقات
-for(let i = 9; i <= 25; i++){
+// المحاضرات من 11 إلى 25: محجوبة العناوين والمرفقات
+for(let i = 11; i <= 25; i++){
   lectures.push({
     status: "coming",
     titleAr: "", titleEn: "", descAr: "", descEn: "",
@@ -1997,6 +2019,534 @@ const lectureContent = {
     {ar:"في اللوحة العربية، يُفضَّل أن يبدأ ترتيب أهم العناصر من أعلى اليسار بدلاً من أعلى اليمين.", en:"In an Arabic dashboard, the most important elements should preferably start from the top-left instead of the top-right.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
     {ar:"المبدأ الصحيح في اللوحات التفاعلية هو عرض الإجمالي أولًا ثم السماح بالنزول بالضغط إلى التفصيل (Drill-down).", en:"The correct principle in interactive dashboards is showing the overview first, then allowing drill-down into detail.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
     {ar:"عمودان بقيمتي 91% و93% مع محور يبدأ من 90% يُظهران الفرق الحقيقي بدقة دون أي تضليل بصري.", en:"Two bars at 91% and 93% with an axis starting at 90% show the true difference accurately with no visual distortion.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1}
+  ]
+},
+
+/* ---------------- LECTURE 9 ---------------- */
+8: {
+  lectureId: 'Lecture9_ChangeManagement',
+  modules: [
+    {
+      icon:"1️⃣",
+      title:{ar:"ما إدارة التغيير؟ ولماذا هي أصعب في القطاع الصحي؟", en:"What is Change Management? Why is it Harder in Healthcare?"},
+      sections:[
+        {icon:"👥", heading:{ar:"التعريف: الجانب البشري المنظّم من التحول", en:"Definition: the Organized Human Side of Transformation"}, points:[
+          {ar:"إدارة التغيير هي الجانب البشري المنظم من التحول: كيف نهيّئ الناس ونُشركهم ونُمكّنهم ليتبنوا طريقة عمل جديدة ويحافظوا عليها. التقنية والإجراء الجديد لا يكفيان وحدهما؛ فالنظام الإلكتروني الممتاز قد يُتجاوز بحيل التفافية إذا لم يقتنع به المستخدم — وهذا يربط مباشرة بمفهوم الالتفاف (Workaround) الذي درسناه في محاضرة الجولات الاستباقية.", en:"Change management is the organized human side of transformation: how we prepare people, engage them, and enable them to adopt a new way of working and sustain it. The new technology or procedure alone isn't enough; an excellent electronic system can still be bypassed with workarounds if the user isn't convinced of it — directly linking to the Workaround concept from the Proactive Rounds lecture."}
+        ]},
+        {icon:"⚖️", heading:{ar:"التغيير مقابل الانتقال — تفريق أوضحه William Bridges", en:"Change vs. Transition — a Distinction Clarified by William Bridges"}, table:{
+          headers:{ar:["","التغيير (Change)","الانتقال (Transition)"], en:["","Change","Transition"]},
+          rows:[
+            {ar:["طبيعته","حدث خارجي: نظام جديد، هيكل جديد، سياسة جديدة","عملية نفسية داخلية: التخلي عن القديم وتقبّل الجديد"], en:["Nature","An external event: a new system, structure, or policy","An internal psychological process: letting go of the old and accepting the new"]},
+            {ar:["سرعته","قد يحدث في يوم","يستغرق وقتًا ويختلف من شخص لآخر"], en:["Speed","Can happen in a single day","Takes time and varies person to person"]},
+            {ar:["مثال","يوم التشغيل الفعلي للنظام","شعور الطبيب بفقدان طريقته المألوفة في الكتابة"], en:["Example","The system's actual go-live day","A physician's sense of losing their familiar way of writing"]}
+          ]
+        }, points:[
+          {ar:"هذا التمييز جوهري: إعلان 'التشغيل الفعلي' (Change) لا يعني أن الانتقال النفسي (Transition) قد اكتمل. كثير من فشل مبادرات التغيير في الصحة سببه معاملة التغيير كحدث واحد بدلاً من عملية مستمرة تحتاج دعمًا بعد يوم التشغيل بوقت طويل.", en:"This distinction is fundamental: announcing the actual 'go-live' (Change) doesn't mean the psychological Transition is complete. Much of the failure in healthcare change initiatives stems from treating change as a single event rather than an ongoing process needing support long after go-live day."}
+        ]},
+        {icon:"🏥", heading:{ar:"لماذا القطاع الصحي مختلف؟ سبع خصوصيات", en:"Why is Healthcare Different? Seven Distinctive Factors"}, table:{
+          headers:{ar:["الخصوصية","أثرها على التغيير"], en:["Distinctive Factor","Its Effect on Change"]},
+          rows:[
+            {ar:["الاستقلالية المهنية","المهني الصحي يرى نفسه صاحب قرار سريري، فيقاوم ما يبدو تقييدًا لحكمه"], en:["Professional autonomy","Healthcare professionals see themselves as clinical decision-makers, resisting what looks like a constraint on their judgment"]},
+            {ar:["الهرمية والتعدد المهني","تغيير يمر بأطباء وتمريض وصيدلة ومختبر وإدارة، ولكل مجموعة ثقافتها"], en:["Hierarchy and professional plurality","Change passes through physicians, nursing, pharmacy, lab, and administration, each with its own culture"]},
+            {ar:["تشغيل 24/7","لا وقت توقف للتدريب، وتتعدد الورديات، ويصعب جمع الجميع"], en:["24/7 operation","No downtime for training, multiple shifts, hard to gather everyone"]},
+            {ar:["المخاطرة العالية","الخطأ في التطبيق قد يؤذي مريضًا، فيزداد الحذر ويطول التجريب"], en:["High stakes","An implementation error could harm a patient, so caution increases and piloting takes longer"]},
+            {ar:["الإرهاق وتعدد المبادرات","'إرهاق التغيير': مبادرات كثيرة فيشكك الناس في جدوى الجديدة"], en:["Fatigue and initiative overload","'Change fatigue': so many initiatives that people doubt the value of the next one"]},
+            {ar:["ضغط الاعتماد والتنظيم","يُطلب التغيير أحيانًا من الخارج، فيفتقر إلى شعور الملكية"], en:["Accreditation and regulatory pressure","Change is sometimes mandated externally, lacking a sense of ownership"]},
+            {ar:["أثر مباشر على المريض","مقاييس النجاح تتجاوز الرضا الوظيفي إلى السلامة والنتائج"], en:["Direct patient impact","Success metrics extend beyond job satisfaction to safety and outcomes"]}
+          ]
+        }}
+      ]
+    },
+    {
+      icon:"2️⃣",
+      title:{ar:"نموذج Lewin الثلاثي", en:"Lewin's Three-Stage Model"},
+      sections:[
+        {icon:"🧊", heading:{ar:"إذابة الجليد ← التغيير ← إعادة التجميد", en:"Unfreeze ← Change ← Refreeze"}, table:{
+          headers:{ar:["المرحلة","معناها","في المستشفى"], en:["Stage","Meaning","In the Hospital"]},
+          rows:[
+            {ar:["1. إذابة الجليد (Unfreeze)","زعزعة الوضع الراهن، وإقناع الناس بأن الحالي لا يكفي","عرض بيانات أخطاء الوصفات اليدوية، وقصص حوادث وشيكة"], en:["1. Unfreeze","Disrupting the status quo, convincing people the current state is insufficient","Presenting data on handwritten-prescription errors, and near-miss stories"]},
+            {ar:["2. التغيير (Change / Move)","التنقل إلى الأسلوب الجديد عبر التدريب والتجريب","تدريب وتشغيل تجريبي في قسم واحد"], en:["2. Change / Move","Moving to the new approach via training and piloting","Training and a pilot run in a single department"]},
+            {ar:["3. إعادة التجميد (Refreeze)","تثبيت الجديد في السياسات والمقاييس والثقافة","تحديث الإجراء، وإدخال المؤشر في التقارير الدورية"], en:["3. Refreeze","Locking the new way into policies, metrics, and culture","Updating the procedure, and adding the indicator to periodic reports"]}
+          ]
+        }, points:[
+          {ar:"وضعه Kurt Lewin في أربعينيات القرن العشرين، وهو الأساس لكثير مما جاء بعده من نماذج التغيير.", en:"Developed by Kurt Lewin in the 1940s, it is the foundation for much of what followed in change-management models."},
+          {ar:"<b>ملاحظة نقدية:</b> نموذج Lewin بسيط ومفيد للصورة الكبرى، لكنه لا يخبرنا كيف نُنفّذ بالتفصيل، ولذلك نكمّله بنماذج أخرى. وقد انتقد بعضهم فكرة 'إعادة التجميد' لأن المنظمات الحديثة تتغير باستمرار.", en:"<b>Critical note:</b> Lewin's model is simple and useful for the big picture, but doesn't tell us how to execute in detail, so we complement it with other models. Some critics also question the 'Refreeze' idea, since modern organizations change continuously."}
+        ]},
+        {icon:"⚔️", heading:{ar:"تحليل المجال القوي (Force Field Analysis)", en:"Force Field Analysis"}, table:{
+          headers:{ar:["القوى الدافعة (مثال)","القوى المقاومة (مثال)"], en:["Driving Forces (Example)","Resisting Forces (Example)"]},
+          rows:[
+            {ar:["أخطاء قراءة الخط اليدوي","بطء الكتابة على الحاسوب أول الأمر"], en:["Handwriting-misreading errors","Initial slowness typing on the computer"]},
+            {ar:["متطلبات الاعتماد","ضغط المرضى وقلة الوقت"], en:["Accreditation requirements","Patient-load pressure and lack of time"]},
+            {ar:["دعم الإدارة العليا","ضعف مهارة بعض المستخدمين"], en:["Senior management support","Weak digital skills among some users"]},
+            {ar:["إمكانية التنبيه الدوائي","الشك في موثوقية النظام وانقطاع الشبكة"], en:["Medication-alert capability","Doubt in system reliability and network outages"]}
+          ]
+        }, points:[
+          {ar:"من أدوات Lewin: نضع القوى الدافعة للتغيير مقابل القوى المقاومة، ونعمل على <b>تقليل المقاومة أكثر من زيادة الدفع</b> — لأن زيادة الدفع وحدها غالبًا ترفع التوتر دون إزالة السبب الجذري للمقاومة.", en:"One of Lewin's tools: we map driving forces against resisting forces, and work to <b>reduce resistance rather than simply increase pressure</b> — since more pressure alone usually raises tension without removing the root cause of resistance."}
+        ]}
+      ]
+    },
+    {
+      icon:"3️⃣",
+      title:{ar:"نموذج Kotter ذو الخطوات الثماني", en:"Kotter's Eight-Step Model"},
+      sections:[
+        {icon:"🪜", heading:{ar:"ثماني خطوات موجَّهة للقائد", en:"Eight Steps Addressed to the Leader"}, table:{
+          headers:{ar:["#","الخطوة","في الوصفة الإلكترونية (مثال)"], en:["#","Step","In the E-Prescribing Example"]},
+          rows:[
+            {ar:["1","خلق الإلحاح","'حدثت 14 حادثة وشيكة بسبب الخط اليدوي هذا العام' (أرقام افتراضية)"], en:["1","Create urgency","\"14 near misses occurred due to handwriting this year\" (illustrative figures)"]},
+            {ar:["2","بناء تحالف قيادي","رئيس الأطباء ومدير التمريض والصيدلية وتقنية المعلومات"], en:["2","Build a guiding coalition","Chief of physicians, nursing director, pharmacy, and IT"]},
+            {ar:["3","صياغة رؤية واستراتيجية","'لا وصفة مكتوبة يدويًا في المستشفى بحلول نهاية العام'"], en:["3","Form a vision and strategy","\"No handwritten prescriptions in the hospital by year-end\""]},
+            {ar:["4","حشد 'جيش المتطوعين'","مناصرون من كل قسم"], en:["4","Enlist a 'volunteer army'","Champions from every department"]},
+            {ar:["5","تمكين العمل بإزالة العوائق","وقت للتدريب ضمن الدوام، وحل عقبة الأجهزة"], en:["5","Enable action by removing barriers","Training time within shifts, and resolving the device shortage"]},
+            {ar:["6","تحقيق مكاسب قصيرة المدى","قسم الباطنية بلا أخطاء قراءة خلال شهرين"], en:["6","Generate short-term wins","Internal medicine department with no reading errors within two months"]},
+            {ar:["7","تثبيت التسارع","التوسع لبقية الأقسام وتحسين النظام"], en:["7","Sustain acceleration","Expanding to remaining departments and improving the system"]},
+            {ar:["8","ترسيخ التغيير في الثقافة","إدخاله في توجيه الموظفين الجدد وتقييم الأداء"], en:["8","Anchor change in culture","Embedding it in new-hire orientation and performance appraisal"]}
+          ]
+        }, points:[
+          {ar:"قدمه John Kotter في مقال Harvard Business Review عام 1995 وكتاب Leading Change عام 1996، وهو يخاطب القائد تحديدًا لا الفرد المتأثر بالتغيير.", en:"Introduced by John Kotter in a 1995 Harvard Business Review article and the 1996 book Leading Change, it specifically addresses the leader, not the individual affected by change."},
+          {ar:"<b>نقطة تدريبية:</b> من أشهر أخطاء القادة إعلان النصر مبكرًا (الخطوة 7)، كأن يُعلَن نجاح النظام بعد أسبوعين من التشغيل ثم تعود الممارسات القديمة لاحقًا.", en:"<b>Training point:</b> one of the most common leader mistakes is declaring victory too early (Step 7) — announcing the system's success after two weeks of go-live, only for old practices to creep back later."}
+        ]}
+      ]
+    },
+    {
+      icon:"4️⃣",
+      title:{ar:"نموذج ADKAR على مستوى الفرد", en:"The ADKAR Model at the Individual Level"},
+      sections:[
+        {icon:"🔎", heading:{ar:"خمسة عناصر تشخّص أين يتعثر كل فرد", en:"Five Elements Diagnosing Where Each Individual Gets Stuck"}, table:{
+          headers:{ar:["العنصر","السؤال التشخيصي","إن كان ناقصًا"], en:["Element","Diagnostic Question","If Missing"]},
+          rows:[
+            {ar:["A الوعي (Awareness)","هل يعرف لماذا نغيّر؟","تواصل واضح بالسبب"], en:["A Awareness","Does he know why we're changing?","Clear communication of the reason"]},
+            {ar:["D الرغبة (Desire)","هل يريد أن يشارك؟","إشراكه، ومعالجة مخاوفه، ومعرفة ما يربحه"], en:["D Desire","Does he want to participate?","Engage him, address his concerns, show what he gains"]},
+            {ar:["K المعرفة (Knowledge)","هل يعرف كيف يتغير؟","تدريب، وأدلة، وأمثلة"], en:["K Knowledge","Does he know how to change?","Training, guides, and examples"]},
+            {ar:["A القدرة (Ability)","هل يستطيع التنفيذ فعلًا؟","ممارسة، ودعم عند الحاجة، ووقت"], en:["A Ability","Can he actually execute it?","Practice, on-demand support, and time"]},
+            {ar:["R التعزيز (Reinforcement)","هل يستمر؟","تغذية راجعة، وتقدير، وقياس"], en:["R Reinforcement","Does it stick?","Feedback, recognition, and measurement"]}
+          ]
+        }, points:[
+          {ar:"طوره Jeff Hiatt ومؤسسة Prosci. هو نموذج يشخّص أين يتعثر كل فرد، ويُطبَّق عادة بالترتيب نفسه — إذ لا فائدة من تدريب (K) شخص لم يقتنع بعد بالحاجة للتغيير (D).", en:"Developed by Jeff Hiatt and Prosci, this model diagnoses where each individual gets stuck, and is usually applied in this same sequence — there's no benefit training (K) someone who isn't yet convinced of the need to change (D)."}
+        ]},
+        {icon:"🗂️", heading:{ar:"مثال تشخيصي: مطابقة الملاحظة بالعطل والتدخل", en:"Diagnostic Example: Matching the Observation to the Gap and Intervention"}, table:{
+          headers:{ar:["الملاحظة","أين العطل؟","التدخل"], en:["Observation","Where's the Gap?","Intervention"]},
+          rows:[
+            {ar:["'لماذا نغير نظامًا يعمل؟'","وعي","عرض بيانات الحوادث الوشيكة"], en:["\"Why change a system that works?\"","Awareness","Presenting near-miss data"]},
+            {ar:["'أعرف السبب، لكن لن أكتب على الحاسوب'","رغبة","الإصغاء إلى المخاوف، وإشراكه في ضبط النظام"], en:["\"I know the reason, but I won't type on a computer\"","Desire","Listening to concerns, involving him in system configuration"]},
+            {ar:["'أريد لكن لا أعرف كيف أبحث عن الدواء'","معرفة","تدريب مختصر ودليل مصوّر"], en:["\"I want to, but I don't know how to search for the medication\"","Knowledge","A short training and a visual guide"]},
+            {ar:["'تعلّمت لكن النظام بطيء'","قدرة","حل الأجهزة، وتخصيص مساندين في الأسابيع الأولى"], en:["\"I learned, but the system is slow\"","Ability","Fixing the devices, assigning super-users in the early weeks"]},
+            {ar:["'عاد الزملاء إلى الورق بعد شهر'","تعزيز","مؤشرات معلنة، ومتابعة، وتقدير للملتزمين"], en:["\"Colleagues went back to paper after a month\"","Reinforcement","Published indicators, follow-up, and recognition for compliant staff"]}
+          ]
+        }, points:[
+          {ar:"<b>قيمة ADKAR:</b> يمنع تطبيق 'التدريب' حلًا لكل مشكلة، فكثير من التعثر سببه الرغبة لا المعرفة — وتوجيه جهود كبيرة نحو تدريب إضافي لشخص يعاني أصلاً من مشكلة في الرغبة (D) هو هدر للموارد ولا يحل المشكلة الحقيقية.", en:"<b>ADKAR's value:</b> it prevents 'training' from becoming the default fix for everything — much of the stalling is caused by Desire, not Knowledge, and pouring extra training into someone whose real gap is Desire (D) wastes resources without solving the actual problem."}
+        ]}
+      ]
+    },
+    {
+      icon:"5️⃣",
+      title:{ar:"نموذج Bridges — الانتقال النفسي", en:"Bridges' Model — the Psychological Transition"},
+      sections:[
+        {icon:"🌉", heading:{ar:"ثلاث مراحل تفسّر لماذا يتعثر الناس حتى بعد 'التشغيل'", en:"Three Stages Explaining Why People Stall Even After 'Go-Live'"}, table:{
+          headers:{ar:["المرحلة","ما يحدث","ما يحتاجه الناس"], en:["Stage","What Happens","What People Need"]},
+          rows:[
+            {ar:["1. النهايات (Endings)","فقدان القديم: المهارة المألوفة، والمكانة، وطريقة العمل","الاعتراف بالفقد، وشرح ما سيبقى وما سيتغير"], en:["1. Endings","Losing the old: familiar skill, standing, and way of working","Acknowledging the loss, and explaining what stays and what changes"]},
+            {ar:["2. المنطقة المحايدة (Neutral Zone)","ارتباك، وإنتاجية أقل، وإبداع محتمل","توجيه واضح، وأهداف مؤقتة، وتواصل متكرر"], en:["2. Neutral Zone","Confusion, lower productivity, potential creativity","Clear direction, interim goals, and frequent communication"]},
+            {ar:["3. البدايات الجديدة (New Beginnings)","تبنٍّ للهوية والأسلوب الجديد","تعزيز، ونجاحات، ومشاركة في التحسين"], en:["3. New Beginnings","Adopting the new identity and style","Reinforcement, successes, and participation in improvement"]}
+          ]
+        }, points:[
+          {ar:"يصف William Bridges ثلاث مراحل للانتقال، وهو يفسّر لماذا يتعثر الناس حتى بعد 'التشغيل' الفعلي للنظام — لأن التغيير (حدث خارجي) قد اكتمل بينما الانتقال النفسي (عملية داخلية) لا يزال جاريًا.", en:"William Bridges describes three transition stages, explaining why people keep stumbling even after the system has actually gone live — because the Change (external event) is complete while the psychological Transition (internal process) is still ongoing."},
+          {ar:"<b>درس عملي:</b> إن تجاهلنا مرحلة النهايات (أن الطبيب يفقد سرعته المألوفة في الكتابة) فسيظهر ذلك مقاومةً تبدو 'عنادًا' وهي في الحقيقة حزن مهني على فقدان.", en:"<b>Practical lesson:</b> if we ignore the Endings stage (a physician losing his familiar writing speed), it surfaces as resistance that looks like 'stubbornness' but is actually professional grief over a loss."}
+        ]},
+        {icon:"📉", heading:{ar:"منحنى التغيير المقتبس من Kübler-Ross", en:"The Change Curve Adapted From Kübler-Ross"}, points:[
+          {ar:"يستخدم كثيرون 'منحنى التغيير' المقتبس من مراحل الحزن عند Elisabeth Kübler-Ross (الإنكار، الغضب، المساومة، الاكتئاب، القبول). وهو مفيد لتخيّل تقلب المشاعر. <b>تنبيه منهجي:</b> نستخدمه أداةَ حوار لا نموذجًا تنبؤيًا دقيقًا لمسار كل فرد.", en:"Many use the 'Change Curve', adapted from Elisabeth Kübler-Ross's stages of grief (denial, anger, bargaining, depression, acceptance). It's useful for picturing emotional fluctuation. <b>Methodological caution:</b> we use it as a conversation tool, not a precise predictive model of any one individual's path."}
+        ]}
+      ]
+    },
+    {
+      icon:"6️⃣",
+      title:{ar:"نموذج Rogers — انتشار الابتكارات", en:"Rogers' Diffusion of Innovations"},
+      sections:[
+        {icon:"📊", heading:{ar:"خمس فئات تتبنى الجديد بسرعات مختلفة", en:"Five Categories Adopting the New at Different Speeds"}, table:{
+          headers:{ar:["الفئة","نسبتها التقريبية في النموذج","سلوكها"], en:["Category","Approximate Model Share","Behavior"]},
+          rows:[
+            {ar:["المبتكرون (Innovators)","2.5%","يجربون كل جديد، ويتحملون المخاطرة"], en:["Innovators","2.5%","Try everything new, tolerate risk"]},
+            {ar:["المتبنّون الأوائل (Early Adopters)","13.5%","قادة رأي محترمون، وقدوة للآخرين"], en:["Early Adopters","13.5%","Respected opinion leaders, role models for others"]},
+            {ar:["الأغلبية المبكرة (Early Majority)","34%","يتبنون بعد أن يروا نجاحًا"], en:["Early Majority","34%","Adopt after seeing success"]},
+            {ar:["الأغلبية المتأخرة (Late Majority)","34%","متشككون، يتبنون تحت ضغط الأقران أو الضرورة"], en:["Late Majority","34%","Skeptical, adopt under peer pressure or necessity"]},
+            {ar:["المتأخرون (Laggards)","16%","يتمسكون بالتقليدي أطول وقت"], en:["Laggards","16%","Hold onto the traditional way longest"]}
+          ]
+        }, points:[
+          {ar:"وصفه Everett Rogers في كتاب Diffusion of Innovations (1962)، وهو يشرح كيف ينتشر الجديد بين مجموعة.", en:"Described by Everett Rogers in Diffusion of Innovations (1962), explaining how something new spreads through a group."}
+        ]},
+        {icon:"🚀", heading:{ar:"خمس خصائص تسرّع تبنّي الابتكار", en:"Five Innovation Traits That Speed Adoption"}, points:[
+          {ar:"<b>1. الميزة النسبية:</b> هل هو أفضل من الحالي؟ <b>2. التوافق:</b> هل ينسجم مع القيم وطريقة العمل؟ <b>3. التعقيد:</b> كلما قلّ ازداد التبني. <b>4. قابلية التجريب:</b> هل يمكن اختباره على نطاق صغير؟ <b>5. قابلية الملاحظة:</b> هل يرى الآخرون نتائجه؟", en:"<b>1. Relative advantage:</b> is it better than the current way? <b>2. Compatibility:</b> does it fit existing values and ways of working? <b>3. Complexity:</b> the lower it is, the faster adoption. <b>4. Trialability:</b> can it be tested at small scale? <b>5. Observability:</b> can others see its results?"},
+          {ar:"<b>تطبيق صحي:</b> نبدأ بقسم تقوده قدوة محترمة (متبنٍّ مبكر) لا بالقسم الأكثر حماسًا فقط، ونجعل النتائج مرئية. وتجدر الإشارة إلى أن Greenhalgh وزملاءها (2004) راجعوا انتشار الابتكارات في الخدمات الصحية تحديدًا، وبيّنوا أنه أعقد من النموذج البسيط وتتحكم فيه عوامل تنظيمية وسياقية.", en:"<b>Healthcare application:</b> we start with a department led by a respected role model (an early adopter), not simply the most enthusiastic one, and make results visible. Note that Greenhalgh and colleagues (2004) specifically reviewed innovation diffusion in health services and showed it's more complex than the simple model, governed by organizational and contextual factors."}
+        ]}
+      ]
+    },
+    {
+      icon:"7️⃣",
+      title:{ar:"أدوات مكمّلة مناسبة للقطاع الصحي", en:"Complementary Tools Suited to Healthcare"},
+      sections:[
+        {icon:"🧰", heading:{ar:"أربع أدوات تكمّل النماذج الأساسية", en:"Four Tools Complementing the Core Models"}, table:{
+          headers:{ar:["الأداة","الفكرة","موضعها"], en:["Tool","The Idea","Where It Fits"]},
+          rows:[
+            {ar:["نموذج التحسين (IHI Model for Improvement)","ثلاثة أسئلة: ماذا نحاول تحقيقه؟ كيف نعرف أن التغيير تحسّن؟ أي تغيير نجرّب؟ ثم دورات PDSA","اختبار التغيير بنطاق صغير قبل التعميم"], en:["IHI Model for Improvement","Three questions: what are we trying to accomplish? how will we know a change is an improvement? what change can we test? then PDSA cycles","Testing change at small scale before spreading it"]},
+            {ar:["تحليل أصحاب المصلحة","من يتأثر؟ ما نفوذه؟ ما موقفه؟","تخطيط التواصل والإشراك"], en:["Stakeholder analysis","Who's affected? What's their influence? What's their stance?","Planning communication and engagement"]},
+            {ar:["McKinsey 7S","سبعة عناصر مترابطة: الاستراتيجية، الهيكل، الأنظمة، القيم المشتركة، المهارات، الأسلوب، الأفراد","فحص اتساق المنظمة قبل التغيير"], en:["McKinsey 7S","Seven interlinked elements: strategy, structure, systems, shared values, skills, style, staff","Checking organizational coherence before change"]},
+            {ar:["المناصرون (Change Champions)","أفراد من الخط الأمامي يدعمون زملاءهم","دعم الورديات المختلفة"], en:["Change Champions","Front-line individuals supporting their peers","Covering different shifts"]}
+          ]
+        }},
+        {icon:"🗺️", heading:{ar:"مثال على تحليل أصحاب المصلحة", en:"A Worked Stakeholder Analysis Example"}, table:{
+          headers:{ar:["الجهة","الأثر","الموقف المبدئي","الإجراء"], en:["Group","Impact","Initial Stance","Action"]},
+          rows:[
+            {ar:["الأطباء","عالٍ جدًا","متحفظ على الوقت","إشراك قادتهم، وتخفيف مبكر للعبء"], en:["Physicians","Very high","Reserved about time cost","Engage their leaders, early workload relief"]},
+            {ar:["التمريض","عالٍ","متفاوت","مناصرون في كل وردية"], en:["Nursing","High","Mixed","Champions on every shift"]},
+            {ar:["الصيدلية","عالٍ","داعم","شريك في تصميم التنبيهات"], en:["Pharmacy","High","Supportive","Partner in alert design"]},
+            {ar:["تقنية المعلومات","عالٍ","داعم، مثقل بالعمل","تحديد مسؤوليات ومواعيد واقعية"], en:["IT","High","Supportive, overloaded","Set realistic responsibilities and deadlines"]},
+            {ar:["الإدارة العليا","متوسط","داعم","رعاية معلنة"], en:["Senior management","Moderate","Supportive","Visible sponsorship"]}
+          ]
+        }}
+      ]
+    },
+    {
+      icon:"8️⃣",
+      title:{ar:"التعامل مع المقاومة", en:"Handling Resistance"},
+      sections:[
+        {icon:"🛡️", heading:{ar:"المقاومة ليست عدوًا دائمًا — بل معلومة", en:"Resistance Isn't Always an Enemy — It's Often Information"}, table:{
+          headers:{ar:["سبب المقاومة","علامتها","الاستجابة"], en:["Cause of Resistance","Its Sign","Response"]},
+          rows:[
+            {ar:["الخوف من فقدان الكفاءة","'لن أستطيع'","تدريب تدريجي وتبسيط ودعم قريب"], en:["Fear of losing competence","\"I won't be able to\"","Gradual training, simplification, and close support"]},
+            {ar:["فقدان السيطرة والاستقلالية","'يفرضون علينا'","إشراك في التصميم، واختيار ضمن إطار"], en:["Loss of control and autonomy","\"They're imposing this on us\"","Involvement in design, and choice within a framework"]},
+            {ar:["الشك في الجدوى","'جرّبنا قبل ذلك وفشل'","عرض بيانات، وتجريب صغير، والاعتراف بالتجارب السابقة"], en:["Doubt in the value","\"We tried this before and it failed\"","Presenting data, small-scale piloting, and acknowledging past attempts"]},
+            {ar:["إرهاق التغيير","'مبادرة جديدة أخرى!'","تقليل المبادرات المتزامنة، وربطها ببعضها"], en:["Change fatigue","\"Another new initiative!\"","Reducing concurrent initiatives, linking them together"]},
+            {ar:["ضغط الوقت","'ليس لدي وقت'","تخصيص وقت محمي، وإزالة مهمة بديلة"], en:["Time pressure","\"I don't have time\"","Allocating protected time, and removing a substitute task"]}
+          ]
+        }, points:[
+          {ar:"المقاومة في كثير من الأحيان معلومة: قد تكشف مشكلة حقيقية في التصميم أو التوقيت. ولذلك نسأل قبل أن نحكم: ما الذي تقوله لنا؟ — فمعاملة كل مقاومة كعائق يُقمَع بدل إشارة يُستمع إليها هو خطأ شائع يُفوّت فرصًا حقيقية لتحسين خطة التغيير نفسها.", en:"Resistance is often information: it may reveal a real problem in the design or timing. So we ask before we judge: what is it telling us? Treating every instance of resistance as an obstacle to suppress, rather than a signal to listen to, is a common mistake that misses real opportunities to improve the change plan itself."}
+        ]}
+      ]
+    },
+    {
+      icon:"9️⃣",
+      title:{ar:"خريطة طريق متكاملة: أي نموذج لأي سؤال؟", en:"An Integrated Roadmap: Which Model for Which Question?"},
+      sections:[
+        {icon:"🧭", heading:{ar:"لا ننتقي نموذجًا واحدًا — لكل نموذج وظيفة", en:"We Don't Pick Just One Model — Each Has Its Own Function"}, table:{
+          headers:{ar:["السؤال","النموذج الأنسب"], en:["Question","Best-Fit Model"]},
+          rows:[
+            {ar:["ما الصورة الكبرى؟ هل نحن في مرحلة إذابة أم تغيير أم تثبيت؟","Lewin"], en:["What's the big picture? Are we unfreezing, changing, or refreezing?","Lewin"]},
+            {ar:["ماذا يفعل القائد على مستوى المنظمة، وبأي ترتيب؟","Kotter"], en:["What does the leader do at the organizational level, and in what order?","Kotter"]},
+            {ar:["أين يتعثر هذا الفرد أو هذا القسم؟","ADKAR"], en:["Where is this individual or department getting stuck?","ADKAR"]},
+            {ar:["لماذا يبدو الناس حزانى أو مرتبكين رغم نجاح التشغيل؟","Bridges"], en:["Why do people seem sad or confused despite a successful go-live?","Bridges"]},
+            {ar:["كيف ينتشر الجديد وكيف نختار القسم الأول؟","Rogers"], en:["How does the new spread, and how do we pick the first department?","Rogers"]},
+            {ar:["كيف نجرّب بأمان ونقيس؟","IHI / PDSA"], en:["How do we test safely and measure?","IHI / PDSA"]}
+          ]
+        }, points:[
+          {ar:"هذه الخريطة هي الخلاصة العملية للمحاضرة كلها: قائد التغيير الناجح لا يسأل 'أي نموذج هو الصحيح؟' بل 'أي سؤال أطرحه الآن، وأي نموذج يجيب عنه؟' فالنماذج أدوات متكاملة لا بدائل متنافسة.", en:"This map is the practical takeaway of the whole lecture: a successful change leader doesn't ask 'which model is correct?' but 'what question am I asking right now, and which model answers it?' — the models are complementary tools, not competing alternatives."}
+        ]}
+      ]
+    }
+  ],
+  reviewBank: {
+    tf: [
+      {ar:"وفق تفريق William Bridges، 'التغيير' هو العملية النفسية الداخلية، و'الانتقال' هو الحدث الخارجي.", en:"Per William Bridges' distinction, 'Change' is the internal psychological process, and 'Transition' is the external event.", a:false, expAr:"خطأ — العكس هو الصحيح: التغيير حدث خارجي (نظام جديد)، والانتقال عملية نفسية داخلية (التخلي عن القديم وتقبّل الجديد).", expEn:"False — it's the reverse: Change is the external event (a new system), while Transition is the internal psychological process (letting go of the old and accepting the new)."},
+      {ar:"في نموذج Lewin، مرحلة 'إذابة الجليد' تعني تثبيت الممارسة الجديدة في السياسات والمقاييس.", en:"In Lewin's model, the 'Unfreeze' stage means locking the new practice into policies and metrics.", a:false, expAr:"خطأ — هذا وصف مرحلة 'إعادة التجميد'؛ إذابة الجليد تعني زعزعة الوضع الراهن وإقناع الناس بأن الحالي لا يكفي.", expEn:"False — that describes the 'Refreeze' stage; 'Unfreeze' means disrupting the status quo and convincing people the current state is insufficient."},
+      {ar:"نموذج ADKAR يُطبَّق عادة بالترتيب نفسه (الوعي ثم الرغبة ثم المعرفة ثم القدرة ثم التعزيز) لأنه لا فائدة من تدريب شخص لم يقتنع بعد بالحاجة للتغيير.", en:"ADKAR is usually applied in the same order (Awareness, then Desire, then Knowledge, then Ability, then Reinforcement) because there's no benefit training someone not yet convinced of the need for change.", a:true, expAr:"صحيح.", expEn:"True."},
+      {ar:"وفق نموذج Rogers، تمثّل فئة 'المتبنّون الأوائل' نحو 34% من المجموعة وهم الأكثر تشككًا في الجديد.", en:"Per Rogers' model, the 'Early Adopters' category represents about 34% of the group and are the most skeptical of the new.", a:false, expAr:"خطأ — المتبنّون الأوائل يمثلون نحو 13.5% وهم قادة رأي محترمون، بينما الأغلبية المتأخرة (34%) هي الأكثر تشككًا.", expEn:"False — Early Adopters represent about 13.5% and are respected opinion leaders; the Late Majority (34%) is the most skeptical group."},
+      {ar:"المقاومة للتغيير دائمًا عدوّ يجب قمعه، ولا تحمل أي معلومة مفيدة عن خطة التغيير.", en:"Resistance to change is always an enemy to be suppressed, carrying no useful information about the change plan.", a:false, expAr:"خطأ — المقاومة غالبًا معلومة قد تكشف مشكلة حقيقية في التصميم أو التوقيت، ويجب الاستماع إليها قبل الحكم عليها.", expEn:"False — resistance is often information that may reveal a real problem in design or timing, and should be listened to before being judged."},
+      {ar:"نموذج Kotter ذو الخطوات الثماني موجَّه بالدرجة الأولى لتشخيص أين يتعثر كل فرد على حدة.", en:"Kotter's eight-step model is primarily designed to diagnose where each individual gets stuck.", a:false, expAr:"خطأ — هذا وصف نموذج ADKAR؛ نموذج Kotter يخاطب القائد على مستوى المنظمة ككل.", expEn:"False — that describes the ADKAR model; Kotter's model addresses the leader at the whole-organization level."}
+    ],
+    mcq: [
+      {ar:"ما الأداة من نموذج Lewin التي تضع القوى الدافعة للتغيير مقابل القوى المقاومة؟", en:"Which tool from Lewin's model maps driving forces against resisting forces?",
+       optionsAr:["تحليل المجال القوي (Force Field Analysis)","نموذج ADKAR","خطوات Kotter الثماني","منحنى Kübler-Ross"], optionsEn:["Force Field Analysis","The ADKAR model","Kotter's eight steps","The Kübler-Ross curve"],
+       correct:0, expAr:"تحليل المجال القوي أداة من أدوات Lewin تضع القوى الدافعة مقابل المقاومة، ويُركَّز فيها على تقليل المقاومة.", expEn:"Force Field Analysis is a Lewin tool mapping driving forces against resisting ones, focusing on reducing resistance."},
+      {ar:"أي خطأ قيادي شائع يحدث عند الخطوة السابعة في نموذج Kotter؟", en:"What common leadership mistake occurs at Step 7 of Kotter's model?",
+       optionsAr:["إهمال بناء التحالف القيادي","إعلان النصر مبكرًا فتعود الممارسات القديمة","تجاهل صياغة الرؤية","عدم تحديد الإلحاح"], optionsEn:["Neglecting to build a guiding coalition","Declaring victory too early, so old practices return","Ignoring vision formulation","Failing to establish urgency"],
+       correct:1, expAr:"الخطأ الشائع عند 'تثبيت التسارع' (الخطوة 7) هو إعلان النصر مبكرًا قبل ترسيخ التغيير فعليًا.", expEn:"The common mistake at 'Sustain Acceleration' (Step 7) is declaring victory too early, before the change is truly anchored."},
+      {ar:"موظف يقول: 'أعرف لماذا نغيّر النظام، لكن لن أكتب على الحاسوب' — في أي عنصر من ADKAR يقع العطل؟", en:"An employee says: 'I know why we're changing the system, but I won't type on the computer' — which ADKAR element is the gap in?",
+       optionsAr:["الوعي (Awareness)","الرغبة (Desire)","المعرفة (Knowledge)","القدرة (Ability)"], optionsEn:["Awareness","Desire","Knowledge","Ability"],
+       correct:1, expAr:"معرفة السبب موجودة (الوعي)، لكن غياب الرغبة في المشاركة هو العطل، فيُعالَج بالإصغاء للمخاوف وإشراكه.", expEn:"The reason is known (Awareness present), but the missing willingness to participate is the gap (Desire), addressed by listening to concerns and involving them."},
+      {ar:"ما الخصائص التي تسرّع تبنّي الابتكار وفق Rogers؟ اختر المجموعة الصحيحة.", en:"What traits speed innovation adoption per Rogers? Choose the correct set.",
+       optionsAr:["السعر، العلامة التجارية، الترويج","الميزة النسبية، التوافق، قلة التعقيد، قابلية التجريب، قابلية الملاحظة","الحجم، اللون، الوزن","عدد المستخدمين فقط"], optionsEn:["Price, brand, promotion","Relative advantage, compatibility, low complexity, trialability, observability","Size, color, weight","Number of users only"],
+       correct:1, expAr:"خصائص Rogers الخمس: الميزة النسبية، التوافق، التعقيد (الأقل أفضل)، قابلية التجريب، وقابلية الملاحظة.", expEn:"Rogers' five traits: relative advantage, compatibility, complexity (lower is better), trialability, and observability."},
+      {ar:"موظف يرى أن النظام الجديد 'يُفرَض عليه' دون رأيه — ما سبب المقاومة الأرجح، وما الاستجابة المناسبة؟", en:"An employee feels the new system is 'being imposed' without their input — what's the likely cause of resistance, and the right response?",
+       optionsAr:["ضغط الوقت؛ تخصيص وقت محمي","فقدان السيطرة والاستقلالية؛ إشراكه في التصميم واختيار ضمن إطار","إرهاق التغيير؛ تقليل المبادرات","الخوف من فقدان الكفاءة؛ تدريب تدريجي"], optionsEn:["Time pressure; allocate protected time","Loss of control/autonomy; involve them in design and offer choice within a framework","Change fatigue; reduce initiatives","Fear of losing competence; gradual training"],
+       correct:1, expAr:"عبارة 'يُفرَض عليّ' علامة على فقدان السيطرة والاستقلالية، وتُعالَج بالإشراك في التصميم والاختيار ضمن إطار.", expEn:"The phrase 'imposed on me' signals loss of control/autonomy, addressed by involvement in design and choice within a framework."},
+      {ar:"أي نموذج هو الأنسب للإجابة عن سؤال 'لماذا يبدو الناس حزانى رغم نجاح تشغيل النظام؟'", en:"Which model best answers 'why do people seem sad despite a successful system go-live?'",
+       optionsAr:["Lewin","Kotter","Bridges","Rogers"], optionsEn:["Lewin","Kotter","Bridges","Rogers"],
+       correct:2, expAr:"نموذج Bridges يفسّر الانتقال النفسي، وتحديدًا مرحلة 'النهايات' وفقدان المألوف رغم اكتمال التغيير الخارجي.", expEn:"Bridges' model explains the psychological transition, specifically the 'Endings' stage and loss of the familiar despite the external change being complete."}
+    ],
+    fill: [
+      {ar:"الباحث الذي وضع نموذج التغيير الثلاثي (إذابة الجليد، التغيير، إعادة التجميد) هو ______.", en:"The researcher who developed the three-stage change model (Unfreeze, Change, Refreeze) is ______.", a:"Kurt Lewin / كورت ليفين"},
+      {ar:"نموذج ______، الذي قدّمه John Kotter، يتكون من ثماني خطوات موجَّهة للقائد.", en:"The ______ model, introduced by John Kotter, consists of eight steps addressed to the leader.", a:"Kotter"},
+      {ar:"في نموذج ADKAR، الحرف R يرمز إلى ______، وهو العنصر الذي يضمن استمرار التغيير بعد تبنّيه.", en:"In the ADKAR model, the letter R stands for ______, the element ensuring the change sticks after adoption.", a:"التعزيز / Reinforcement"},
+      {ar:"وفق Rogers، الفئة التي تمثّل نحو 2.5% من المجموعة وتجرّب كل جديد وتتحمل المخاطرة تُسمى ______.", en:"Per Rogers, the category representing about 2.5% of the group, trying everything new and tolerating risk, is called ______.", a:"المبتكرون / Innovators"},
+      {ar:"الكتاب الذي وصف فيه William Bridges مراحل الانتقال النفسي الثلاث هو ______ (أو مفهومه الأساسي: النهايات، المنطقة المحايدة، البدايات الجديدة).", en:"William Bridges' framework describing the three psychological transition stages is known by its three stages: ______, the Neutral Zone, and New Beginnings.", a:"النهايات / Endings"},
+      {ar:"الأداة المأخوذة من حزمة التحسين والتي تطرح ثلاثة أسئلة قبل دورات PDSA تُسمى ______.", en:"The improvement tool posing three questions before PDSA cycles is called the ______.", a:"نموذج التحسين / IHI Model for Improvement"}
+    ],
+    short: [
+      {ar:"اشرح الفرق بين 'التغيير' و'الانتقال' وفق William Bridges، مع مثال لكل منهما.", en:"Explain the difference between 'Change' and 'Transition' per William Bridges, with an example of each.",
+       aAr:"التغيير حدث خارجي قد يحدث في يوم واحد (مثال: يوم تشغيل نظام جديد)، بينما الانتقال عملية نفسية داخلية تستغرق وقتًا وتختلف من شخص لآخر (مثال: شعور الطبيب بفقدان طريقته المألوفة في الكتابة).",
+       aEn:"Change is an external event that can happen in a single day (e.g., a new system's go-live day), while Transition is an internal psychological process taking time and varying person to person (e.g., a physician's sense of losing their familiar writing method)."},
+      {ar:"اذكر ثلاثًا من خصوصيات القطاع الصحي السبع التي تجعل إدارة التغيير فيه أصعب.", en:"Name three of the seven factors that make change management harder in healthcare.",
+       aAr:"مثال: الاستقلالية المهنية، الهرمية والتعدد المهني، تشغيل 24/7، المخاطرة العالية، إرهاق التغيير، ضغط الاعتماد والتنظيم، أو الأثر المباشر على المريض — أي ثلاثة من السبعة.",
+       aEn:"Example: professional autonomy, hierarchy/professional plurality, 24/7 operation, high stakes, change fatigue, accreditation pressure, or direct patient impact — any three of the seven."},
+      {ar:"لماذا يُعدّ نموذج ADKAR مفيدًا لتجنّب خطأ 'التدريب حلًا لكل مشكلة'؟ أعطِ مثالاً.", en:"Why is ADKAR useful for avoiding the 'training fixes everything' mistake? Give an example.",
+       aAr:"لأنه يشخّص العنصر الفعلي المعطل: فموظف يقول 'أريد لكن لا أعرف كيف أبحث عن الدواء' يحتاج تدريبًا (معرفة)، لكن آخر يقول 'يفرضون علينا' يحتاج إشراكًا لا تدريبًا (العطل في الرغبة لا المعرفة).",
+       aEn:"Because it diagnoses the actual broken element: an employee saying 'I want to but don't know how to search for the medication' needs training (Knowledge), but one saying 'it's being imposed on us' needs involvement, not training (the gap is Desire, not Knowledge)."},
+      {ar:"اشرح العلاقة بين خصائص Rogers الخمس للابتكار واختيار 'القسم الأول' لتجريب نظام جديد في المستشفى.", en:"Explain the relationship between Rogers' five innovation traits and choosing the 'first department' to pilot a new hospital system.",
+       aAr:"نختار قسمًا تقوده قدوة محترمة (متبنٍّ مبكر) لضمان قابلية الملاحظة الإيجابية، ونجعل النظام قابلًا للتجريب على نطاق صغير أولًا، ونبرز الميزة النسبية والتوافق مع طريقة عمل القسم لزيادة فرص نجاح التبني قبل التعميم.",
+       aEn:"We choose a department led by a respected role model (an early adopter) to ensure positive observability, make the system trialable at small scale first, and highlight relative advantage and compatibility with the department's workflow to maximize adoption success before scaling up."},
+      {ar:"ما الفرق بين معالجة المقاومة الناتجة عن 'فقدان السيطرة' ومعالجة المقاومة الناتجة عن 'ضغط الوقت'؟", en:"What's the difference between addressing resistance from 'loss of control' versus resistance from 'time pressure'?",
+       aAr:"فقدان السيطرة يُعالَج بالإشراك في التصميم والاختيار ضمن إطار معيّن، بينما ضغط الوقت يُعالَج بتخصيص وقت محمي للتدريب وإزالة مهمة بديلة — فكل سبب مقاومة يحتاج استجابة مختلفة لا حلًا عامًا واحدًا.",
+       aEn:"Loss of control is addressed through involvement in design and choice within a given framework, while time pressure is addressed by allocating protected training time and removing a substitute task — each resistance cause needs a different response, not one generic fix."},
+      {ar:"لماذا يُنصح بعدم 'إعلان النصر مبكرًا' في مبادرات التغيير الصحية، وفق خطوة Kotter السابعة؟", en:"Why is 'declaring victory too early' discouraged in healthcare change initiatives, per Kotter's seventh step?",
+       aAr:"لأن التغيير الحقيقي يحتاج وقتًا ليترسخ في الثقافة والسياسات؛ فالإعلان المبكر (مثل نجاح قسم واحد خلال شهرين) قد يوقف الزخم قبل التعميم على بقية الأقسام، فتعود الممارسات القديمة تدريجيًا.",
+       aEn:"Because real change needs time to anchor in culture and policy; declaring victory too early (e.g., after one department's two-month success) can halt momentum before scaling to the rest of the organization, allowing old practices to gradually creep back."}
+    ]
+  },
+  quizQuestions: [
+    {ar:"وفق William Bridges، 'التغيير' حدث خارجي قد يحدث في يوم واحد، بينما 'الانتقال' عملية نفسية داخلية تستغرق وقتًا.", en:"Per William Bridges, 'Change' is an external event that can happen in a day, while 'Transition' is an internal psychological process taking time.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"في نموذج Lewin، مرحلة 'إذابة الجليد' هي المرحلة التي تُثبَّت فيها الممارسة الجديدة في السياسات والمقاييس.", en:"In Lewin's model, 'Unfreeze' is the stage where the new practice is locked into policies and metrics.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"ما الخطأ القيادي الشائع عند الخطوة السابعة ('تثبيت التسارع') في نموذج Kotter؟", en:"What is the common leadership mistake at Step 7 ('Sustain Acceleration') of Kotter's model?", optionsAr:["إهمال التدريب","إعلان النصر مبكرًا","عدم تشكيل فريق","تجاهل الميزانية"], optionsEn:["Neglecting training","Declaring victory too early","Not forming a team","Ignoring budget"], correct:1},
+    {ar:"في نموذج ADKAR، موظف يعرف لماذا التغيير ويريد المشاركة لكنه لا يعرف كيف ينفّذه — العطل في عنصر 'المعرفة' (Knowledge).", en:"In ADKAR, an employee who knows why the change is happening and wants to participate, but doesn't know how to execute it, has a gap in the 'Knowledge' element.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"وفق نموذج Rogers، 'الأغلبية المتأخرة' تمثّل الفئة الأكثر استعدادًا لتجربة كل جديد فور ظهوره.", en:"Per Rogers' model, the 'Late Majority' is the category most eager to try everything new as soon as it appears.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"المقاومة للتغيير قد تكون معلومة مفيدة تكشف مشكلة حقيقية في التصميم أو التوقيت، لا مجرد عائق يجب قمعه.", en:"Resistance to change can be useful information revealing a real problem in design or timing, not just an obstacle to suppress.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"ما الأداة التي تضع القوى الدافعة للتغيير مقابل القوى المقاومة ضمن نموذج Lewin؟", en:"What tool, within Lewin's model, maps driving forces against resisting forces?", optionsAr:["ADKAR","تحليل المجال القوي (Force Field Analysis)","McKinsey 7S","منحنى Kübler-Ross"], optionsEn:["ADKAR","Force Field Analysis","McKinsey 7S","The Kübler-Ross curve"], correct:1},
+    {ar:"نموذج Bridges هو الأنسب للإجابة عن 'أين يتعثر هذا الفرد تحديدًا؟' بخطوات تشخيصية مرتبة.", en:"Bridges' model is the best fit for answering 'exactly where is this individual getting stuck?' with ordered diagnostic steps.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"من خصائص الابتكار الخمس عند Rogers التي تسرّع تبنّيه: الميزة النسبية، التوافق، قلة التعقيد، قابلية التجريب، وقابلية الملاحظة.", en:"Rogers' five traits speeding innovation adoption include: relative advantage, compatibility, low complexity, trialability, and observability.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"التطبيق الصحي الموصى به وفق Rogers هو البدء بالقسم الأكثر حماسًا فقط، بصرف النظر عن مكانة قائده بين زملائه.", en:"The recommended healthcare application per Rogers is starting with the most enthusiastic department only, regardless of its leader's standing among peers.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1}
+  ]
+},
+
+/* ---------------- LECTURE 10 ---------------- */
+9: {
+  lectureId: 'Lecture10_ConflictManagement',
+  modules: [
+    {
+      icon:"1️⃣",
+      title:{ar:"لماذا الخلاف في المؤسسات الصحية مختلف؟", en:"Why is Conflict in Healthcare Organizations Different?"},
+      sections:[
+        {icon:"🏥", heading:{ar:"ستة عوامل تشكّل طبيعة النزاع في الصحة", en:"Six Factors Shaping the Nature of Conflict in Healthcare"}, table:{
+          headers:{ar:["العامل","أثره في النزاع"], en:["Factor","Its Effect on Conflict"]},
+          rows:[
+            {ar:["الهرمية المهنية (طبيب، تمريض، مساعد)","يسكت الأدنى أو يتجاوز الأعلى الحوار"], en:["Professional hierarchy (physician, nurse, aide)","The junior stays silent, or the senior bypasses dialogue"]},
+            {ar:["فرق متعددة التخصصات","اختلاف لغة العمل وأولوياته: الصيدلي والممرض والطبيب والمختبر والإدارة"], en:["Multidisciplinary teams","Different working language and priorities across pharmacist, nurse, physician, lab, and administration"]},
+            {ar:["ضغط الوقت والإرهاق","يقلل الصبر ويرفع الانفعال"], en:["Time pressure and fatigue","Reduces patience and raises emotional reactivity"]},
+            {ar:["أدوار متداخلة","غموض: من يقرر؟ من يملك الأمر؟"], en:["Overlapping roles","Ambiguity: who decides? who has authority?"]},
+            {ar:["انتقال المسؤولية (تسليم المناوبة)","تتراكم الأخطاء ويتبادل الاتهام"], en:["Handoffs between shifts","Errors accumulate and blame gets exchanged"]},
+            {ar:["المخاطرة العالية","الخلاف ليس شخصيًا فقط، فقد يصل أثره إلى المريض"], en:["High stakes","Conflict isn't merely personal — its impact can reach the patient"]}
+          ]
+        }},
+        {icon:"🎚️", heading:{ar:"ثلاثة مستويات يجب التمييز بينها قبل أي تدخل", en:"Three Levels to Distinguish Before Any Intervention"}, table:{
+          headers:{ar:["المستوى","مثال","المعالجة"], en:["Level","Example","Handling"]},
+          rows:[
+            {ar:["خلاف مهني عادي","رأيان في خطة متابعة غير حرجة","حوار محترم وقرار من صاحب المسؤولية"], en:["Ordinary professional disagreement","Two opinions on a non-critical follow-up plan","Respectful dialogue and a decision by the accountable party"]},
+            {ar:["سلوك مُقوِّض (صراخ، إهانة، تجاهل متعمد، رفض الرد)","طبيب يصرخ على ممرضة أمام المرضى","سياسة السلوك المهني، وتدخل المشرف، ومسار رسمي"], en:["Undermining behavior (yelling, insults, deliberate ignoring, refusal to respond)","A physician shouting at a nurse in front of patients","A professional-conduct policy, supervisor intervention, and a formal pathway"]},
+            {ar:["خلاف يمس سلامة مريض","رفض الطبيب مراجعة جرعة يشك الصيدلي في أمانها","لا يُحسم بالتسوية: توقف واستيضاح وتصعيد حسب المسار المعتمد"], en:["Conflict touching patient safety","A physician refuses to review a dose the pharmacist suspects is unsafe","Not settled by compromise: stop, clarify, and escalate per the approved pathway"]}
+          ]
+        }, points:[
+          {ar:"تشير الأدبيات والجهات المعتمدة إلى أن السلوكيات المُقوِّضة (ومنها تنبيه اللجنة المشتركة رقم 40 عام 2008) ترتبط بتراجع التواصل وبالمخاطر على المرضى، ولهذا تطلب معايير الاعتماد مدونة سلوك ومسارات لمعالجتها. <b>للدقة:</b> راجع نص المعيار المعتمد لديكم قبل الاستشهاد به.", en:"The literature and accrediting bodies indicate that undermining behaviors (including Joint Commission Sentinel Event Alert #40, 2008) are linked to deteriorating communication and patient risk, which is why accreditation standards require a code of conduct and pathways to address them. <b>For precision:</b> consult your own organization's exact standard text before citing it."}
+        ]}
+      ]
+    },
+    {
+      icon:"2️⃣",
+      title:{ar:"كيف يتصاعد الخلاف؟ — نموذج Glasl", en:"How Does Conflict Escalate? — Glasl's Model"},
+      sections:[
+        {icon:"📈", heading:{ar:"ثلاثة مستويات تصاعدية مبسّطة", en:"A Simplified Three-Tier Escalation"}, table:{
+          headers:{ar:["المستوى","ما يحدث في المنشأة","ما يمكن فعله"], en:["Level","What Happens in the Organization","What Can Be Done"]},
+          rows:[
+            {ar:["مبكر","توتر في التسليم، ونبرة حادة، وتمسك بالمواقف","حوار مباشر بعد المناوبة"], en:["Early","Tension at handoff, sharp tone, rigid positions","Direct dialogue after the shift"]},
+            {ar:["متوسط","تشكيك في النوايا، وتحالفات مهنية ('التمريض ضد الأطباء')، وإحراج أمام الفريق","تيسير من رئيس القسم أو وسيط"], en:["Medium","Questioning intentions, professional alliances ('nursing vs. physicians'), public embarrassment","Facilitation by the department head or a mediator"]},
+            {ar:["متأخر","رفض التعاون، وشكاوى متبادلة، وتأثر المرضى","مسار رسمي، وإدارة الموارد البشرية والجودة"], en:["Late","Refusal to cooperate, mutual complaints, patients affected","A formal pathway, involving HR and quality"]}
+          ]
+        }, points:[
+          {ar:"وصف Friedrich Glasl نموذجًا من تسع مراحل موزّعة على ثلاثة مستويات، وهذا عرض مبسّط له.", en:"Friedrich Glasl described a nine-stage model distributed across three levels; this is a simplified presentation of it."},
+          {ar:"<b>علامات مبكرة للتصاعد:</b> تجاهل البلاغات، ورفض الرد على الهاتف، وكتابة ملاحظات اتهامية في الملف، وتجنب العمل مع طرف معين.", en:"<b>Early escalation signs:</b> ignoring reports, refusing to answer the phone, writing accusatory notes in the file, and avoiding working with a particular party."},
+          {ar:"<b>تحذير مهم:</b> لا تُدوَّن الخلافات الشخصية بين العاملين في السجل الطبي للمريض. السجل للحالة السريرية، والخلاف يُعالَج عبر القنوات الإدارية ونظام البلاغات.", en:"<b>Important warning:</b> personal conflicts between staff are never documented in the patient's medical record. The record is for the clinical case; conflict is handled through administrative channels and the incident reporting system."}
+        ]}
+      ]
+    },
+    {
+      icon:"3️⃣",
+      title:{ar:"أساليب التعامل (Thomas-Kilmann) في السياق الطبي", en:"Thomas-Kilmann Conflict Styles in a Clinical Context"},
+      sections:[
+        {icon:"🧩", heading:{ar:"خمسة أساليب: متى تناسب ومتى تُحظَر", en:"Five Styles: When They Fit and When They're Forbidden"}, table:{
+          headers:{ar:["الأسلوب","يناسب","لا يجوز حين"], en:["Style","Fits","Not Allowed When"]},
+          rows:[
+            {ar:["المنافسة (Competing)","حالة طوارئ سريرية، أو مبدأ سلامة غير قابل للتفاوض","يتحول إلى استبداد على الفريق"], en:["Competing","A clinical emergency, or a non-negotiable safety principle","It turns into dominating the team"]},
+            {ar:["التعاون (Collaborating)","خطة علاج معقدة، أو خلاف على عملية مستمرة","الوقت لا يسمح (الطوارئ)"], en:["Collaborating","A complex treatment plan, or a dispute over an ongoing process","Time doesn't allow it (emergencies)"]},
+            {ar:["التسوية (Compromising)","جدولة، وتوزيع أسرّة أو غرف","مسألة سلامة: لا نقبل 'نصف أمان'"], en:["Compromising","Scheduling, bed or room allocation","A safety matter: 'half-safety' is unacceptable"]},
+            {ar:["التجنب (Avoiding)","تهدئة انفعال مؤقتًا بعد موقف حاد","لا يُستخدم لتأجيل مسألة تمس مريضًا"], en:["Avoiding","Temporarily cooling down after a tense moment","Never used to delay a patient-related matter"]},
+            {ar:["التكيّف (Accommodating)","قضية تفضيل شخصي لا أثر لها على الرعاية","لا يُتنازل عن أمر يمس سلامة المريض"], en:["Accommodating","A personal-preference matter with no bearing on care","Never concede on something touching patient safety"]}
+          ]
+        }, points:[
+          {ar:"<b>القاعدة الذهبية في الصحة:</b> إذا مسّ الخلاف سلامة المريض فالأسلوب هو التوقف والتحقق والتصعيد، لا التجنب ولا التكيّف — بصرف النظر عن أي أسلوب شخصي معتاد يميل إليه الفرد في الظروف العادية.", en:"<b>The golden rule in healthcare:</b> if the conflict touches patient safety, the style is to stop, verify, and escalate — never avoid or accommodate — regardless of any individual's habitual personal style in ordinary circumstances."}
+        ]}
+      ]
+    },
+    {
+      icon:"4️⃣",
+      title:{ar:"خمس خطوات لخفض التصعيد بين العاملين الصحيين", en:"Five Steps to De-escalate Conflict Among Healthcare Staff"},
+      sections:[
+        {icon:"🪜", heading:{ar:"نموذج تدريبي من خمس خطوات", en:"A Five-Step Training Model"}, table:{
+          headers:{ar:["#","الخطوة","التطبيق في المنشأة","عبارة نموذجية"], en:["#","Step","Application in the Facility","Sample Phrase"]},
+          rows:[
+            {ar:["1","أوقف","إن كان المريض في خطر فالأولوية له: أنهِ الإجراء الحرج أولًا ثم تحاور. وإلا خذ نفسًا وأجّل الرد","'لنُنهِ إعطاء الجرعة أولًا ثم نتحدث'"], en:["1","Stop","If the patient is at risk, prioritize them: finish the critical procedure first, then talk. Otherwise, take a breath and delay your response","\"Let's finish giving the dose first, then talk\""]},
+            {ar:["2","هيّئ المكان","بعيدًا عن المرضى وأقاربهم وعن مرأى الفريق، وفي وقت لا يفوّت رعاية","'هل نتحدث في غرفة التمريض بعد الجولة؟'"], en:["2","Prepare the setting","Away from patients and families, out of the team's view, at a time that doesn't delay care","\"Shall we talk in the nursing station after rounds?\""]},
+            {ar:["3","أنصت وأقرّ","أستمع لسبب الاستعجال أو الضغط، وأسمّي الشعور","'أفهم أنك مستعجل لأن غرفة العمليات تنتظرك'"], en:["3","Listen and acknowledge","Listen for the reason behind the urgency or pressure, and name the feeling","\"I understand you're in a rush because the OR is waiting for you\""]},
+            {ar:["4","أعد الصياغة","أعيد الحوار إلى المريض كمصلحة مشتركة","'كلانا يريد مريضًا آمنًا وخروجًا في الموعد'"], en:["4","Reframe","Bring the conversation back to the patient as a shared interest","\"We both want a safe patient and an on-time discharge\""]},
+            {ar:["5","اتفق وتابع","خطوة محددة، ومن المسؤول، وموعد، وإبلاغ المشرف إن لزم","'سأتحقق من الجرعة مع المرجع الآن وأخبرك قبل الظهر'"], en:["5","Agree and follow up","A specific step, who's responsible, a deadline, and notifying the supervisor if needed","\"I'll verify the dose against the reference now and let you know before noon\""]}
+          ]
+        }},
+        {icon:"🗣️", heading:{ar:"أداة DESC الجاهزة (من حزمة TeamSTEPPS)", en:"The DESC Tool (From TeamSTEPPS)"}, table:{
+          headers:{ar:["الحرف","معناه","مثال (ممرضة لطبيب)"], en:["Letter","Meaning","Example (nurse to physician)"]},
+          rows:[
+            {ar:["D","صِف الواقعة بمعلومات محددة","'طلبتَ الجرعة شفهيًا مرتين دون كتابتها في النظام'"], en:["D (Describe)","Describe the incident with specific information","\"You requested the dose verbally twice without entering it in the system\""]},
+            {ar:["E","عبّر عن الشعور أو القلق","'أنا قلقة من الخطأ في الفهم'"], en:["E (Express)","Express the feeling or concern","\"I'm worried about a misunderstanding\""]},
+            {ar:["S","اقترح بديلًا محددًا","'هل تدخل الطلب في النظام قبل التنفيذ؟'"], en:["S (Suggest)","Suggest a specific alternative","\"Could you enter the order in the system before it's carried out?\""]},
+            {ar:["C","ما يترتب على الاتفاق أو عدمه (النتيجة)","'بذلك نحمي المريض ونحمي أنفسنا، وإلا سأرفع الأمر للمشرف'"], en:["C (Consequences)","The consequence of agreement or disagreement","\"That protects the patient and protects us — otherwise I'll raise it with the supervisor\""]}
+          ]
+        }, points:[
+          {ar:"هذه الأداة للخلافات السلوكية والمهنية. أما القلق الفوري على سلامة المريض فتُستخدم له أدوات التصعيد المعتمدة في المنشأة.", en:"This tool is for behavioral and professional disagreements. For immediate patient-safety concerns, the organization's approved escalation tools are used instead."}
+        ]},
+        {icon:"🔥", heading:{ar:"تواصل يشعل مقابل تواصل يهدّئ", en:"Inflammatory Communication vs. De-escalating Communication"}, table:{
+          headers:{ar:["يشعل","يهدّئ"], en:["Inflammatory","De-escalating"]},
+          rows:[
+            {ar:["'أنتم الأطباء لا تسمعون'","'حين تتغير الخطة دون إبلاغ التمريض نتعطل في الرعاية، وأحتاج أن نُبلَّغ عند التغيير'"], en:["\"You physicians never listen\"","\"When the plan changes without informing nursing, our care gets disrupted, and I need us to be informed of changes\""]},
+            {ar:["'هذا ليس شغلي'","'أرى أن الأدوار غير واضحة، فهل نحدد من يتولى ماذا؟'"], en:["\"That's not my job\"","\"I think the roles aren't clear — can we define who handles what?\""]},
+            {ar:["'أنت جديد، لا تفهم'","'أخبرني بما رأيت، وسأشرح الاعتبار الذي أعتمد عليه'"], en:["\"You're new, you don't understand\"","\"Tell me what you saw, and I'll explain the reasoning I'm using\""]},
+            {ar:["الشكوى أمام المريض","حديث خاص بعد الإجراء"], en:["Complaining in front of the patient","A private conversation after the procedure"]}
+          ]
+        }}
+      ]
+    },
+    {
+      icon:"5️⃣",
+      title:{ar:"من المواقف إلى المصالح في الفرق السريرية", en:"From Positions to Interests in Clinical Teams"},
+      sections:[
+        {icon:"🤝", heading:{ar:"أربعة مبادئ من كتاب Getting to Yes", en:"Four Principles From Getting to Yes"}, points:[
+          {ar:"يشرح كتاب Fisher وUry (Getting to Yes) أربعة مبادئ: افصل الناس عن المشكلة، وركّز على المصالح لا المواقف، وولّد خيارات تفيد الطرفين، واستخدم معايير موضوعية.", en:"Fisher and Ury's book (Getting to Yes) explains four principles: separate the people from the problem, focus on interests not positions, generate options for mutual gain, and use objective criteria."}
+        ]},
+        {icon:"🔄", heading:{ar:"من الموقف إلى المصلحة: أمثلة سريرية", en:"From Position to Interest: Clinical Examples"}, table:{
+          headers:{ar:["الموقف","المصلحة","خيار مشترك"], en:["Position","Interest","Shared Option"]},
+          rows:[
+            {ar:["'لن أستلم المريض قبل اكتمال الملف'","'أخشى مفاجآت في الليل'","قائمة تحقق للتسليم تُكمل خلال النصف ساعة الأخيرة"], en:["\"I won't take the patient until the file is complete\"","\"I'm afraid of surprises overnight\"","A handoff checklist completed in the last half-hour"]},
+            {ar:["'أريد السرير لمريضي الآن'","'حالته تتدهور في الطوارئ'","معيار موضوعي: أولوية الحالة وفق سياسة إدارة الأسرّة"], en:["\"I want the bed for my patient now\"","\"His condition is deteriorating in the ER\"","Objective criterion: case priority per the bed-management policy"]},
+            {ar:["'لا أقبل مراجعة الصيدلي لطلباتي'","'لا أحب أن أُعطَّل'","قناة سريعة للاستيضاح، وتوثيق التبرير"], en:["\"I won't accept the pharmacist reviewing my orders\"","\"I don't like being held up\"","A fast clarification channel, and documenting the rationale"]}
+          ]
+        }, points:[
+          {ar:"<b>معايير موضوعية متاحة طبيًا:</b> سياسات المنشأة، والإرشادات السريرية المعتمدة، والبيانات (حالات متكررة)، والمرجع الدوائي المعتمد، ورأي طرف أقدم محايد.", en:"<b>Objective criteria available in healthcare:</b> organizational policies, approved clinical guidelines, data (recurring cases), the approved drug reference, and the opinion of a neutral senior party."}
+        ]}
+      ]
+    },
+    {
+      icon:"6️⃣",
+      title:{ar:"سيناريوهات طبية محلولة", en:"Worked Clinical Scenarios"},
+      sections:[
+        {icon:"💊", heading:{ar:"السيناريو 1: 'لا أحتاج إلى مراجعتك'", en:"Scenario 1: 'I Don't Need Your Review'"}, points:[
+          {ar:"<b>الموقف:</b> صيدلي إكلينيكي رأى أن جرعة دواء لمريض يعاني قصورًا كلويًا تحتاج إلى مراجعة. اتصل بالطبيب المقيم فقال بحدة: 'أنا أعرف ما أكتبه، ولا وقت لدي'، وأغلق الخط. الصيدلي غاضب ويفكر: 'سأرفضها وأنتهي'.", en:"<b>Situation:</b> a clinical pharmacist determined a medication dose for a patient with renal impairment needed review. He called the resident physician, who sharply replied: 'I know what I'm writing, I don't have time', and hung up. The pharmacist is angry and thinking: 'I'll just reject it and be done'."},
+          {ar:"<b>المستوى:</b> مسألة تمس سلامة مريض، فلا يجوز التجنب ولا التكيّف، ولا تُحسم بالتسوية. <b>الخطأ المحتمل:</b> رد فعل انتقامي ('سأرفضها وأنتهي') أو الانسحاب بدل الاستيضاح.", en:"<b>Level:</b> a patient-safety-related matter — avoiding or accommodating isn't allowed, and it isn't settled by compromise. <b>Potential mistake:</b> a retaliatory reaction ('I'll just reject it') or withdrawing instead of clarifying."},
+          {ar:"<b>الخطوات:</b> أوقف: لا ينجرّ وراء النبرة (1). يعيد الاتصال بصيغة قصيرة وهادئة: 'أعتذر عن الإزعاج، قلقي من الجرعة لدى مريض بوظائف كلى منخفضة، ومعي نتيجة المختبر هنا، هل نراجعها معًا في دقيقة؟' (3 و4).", en:"<b>Steps:</b> Stop — don't get pulled in by the tone (1). Call back with a short, calm phrasing: 'Sorry to bother you again, I'm concerned about the dose for a patient with reduced kidney function, and I have the lab result here — can we review it together for a minute?' (3 and 4)."},
+          {ar:"إن استمر الرفض يُصعَّد للمستوى الأعلى حسب المسار المعتمد (استشاري أو مشرف)، ولا يُترك الأمر — والتصعيد هنا ليس عقابًا بل حماية للمريض. وبعد الموقف: لقاء هادئ بين الصيدلي والمقيم للاتفاق على أسلوب الاتصال، وبلاغ حادث إن كان للموقف أثر.", en:"If the refusal continues, it's escalated to the next level per the approved pathway (an attending or supervisor), and the matter is never dropped — escalation here isn't punishment but patient protection. Afterward: a calm meeting between pharmacist and resident to agree on a communication approach, and an incident report if the situation had an impact."}
+        ]},
+        {icon:"🔄", heading:{ar:"السيناريو 2: تسليم المناوبة", en:"Scenario 2: Shift Handoff"}, points:[
+          {ar:"<b>الموقف:</b> ممرضة الصباح غاضبة لأن ممرضة الليل لم تُكمل توثيق المضادات الحيوية. وبّختها أمام الفريق: 'دائمًا تتركين لنا الفوضى!'. ردّت الأخرى: 'أنا وحدي عن ثمانية مرضى طوال الليل!'", en:"<b>Situation:</b> the morning nurse is angry that the night nurse didn't complete antibiotic documentation. She scolded her in front of the team: 'You always leave us a mess!' The other replied: 'I was alone covering eight patients all night!'"},
+          {ar:"<b>الانزلاق:</b> من مشكلة عملية (التوثيق) إلى نزاع علاقة، وبحضور آخرين. <b>التدخل:</b> مشرفة الوردية توقف الحوار وتؤجله لمكان خاص (1 و2)، وتسمع الطرفين (3)، وتنقل الحوار إلى المصلحة: 'نريد تسليمًا لا يترك المريض بلا معلومات' (4).", en:"<b>The slide:</b> from a practical issue (documentation) to a relationship conflict, in front of others. <b>Intervention:</b> the shift supervisor stops the exchange and defers it to a private setting (1 and 2), hears both sides (3), and redirects to the shared interest: 'We want a handoff that doesn't leave the patient without information' (4)."},
+          {ar:"ثم معيار موضوعي: قائمة تحقق للتسليم تحدد ما يجب إكماله قبل المغادرة وما يُنقل صراحة، وتُراجَع بعد أسبوع (5). ويُنظر في نقص الكادر كسبب نظامي، فلا يُلام الفرد وحده.", en:"Then an objective criterion: a handoff checklist defining what must be completed before leaving and what's explicitly communicated, reviewed after a week (5). Staffing shortage is examined as a systemic cause, so no individual is blamed alone."}
+        ]},
+        {icon:"😰", heading:{ar:"السيناريو 3: الصراخ أمام المرضى", en:"Scenario 3: Shouting in Front of Patients"}, points:[
+          {ar:"<b>الموقف:</b> استشاري يصرخ على ممرضة جديدة أمام مريض وأسرته لأنها لم تجهز الأدوات. تحمرّ وجنتاها وتصمت. زميلتها تتجنب الحديث خوفًا من العواقب.", en:"<b>Situation:</b> an attending shouts at a new nurse in front of a patient and family because she hadn't prepared the instruments. Her cheeks flush and she goes silent. Her colleague avoids speaking up, fearing the consequences."},
+          {ar:"<b>المستوى:</b> سلوك مُقوِّض لثقافة السلامة لا خلاف مهني عادي، لأن الصراخ أمام المريض ينتهك المدونة السلوكية. <b>الإجراء الفوري:</b> من حضر وكان قادرًا يتدخل بهدوء: 'دكتور، هل نتناقش في الخارج؟ المريض يسمعنا'، ويُنقل النقاش بعيدًا.", en:"<b>Level:</b> undermining behavior against the safety culture, not an ordinary professional disagreement, since shouting in front of a patient violates the code of conduct. <b>Immediate action:</b> whoever is present and able intervenes calmly: 'Doctor, shall we discuss this outside? The patient can hear us', and moves the discussion away."},
+          {ar:"<b>بعد الموقف:</b> دعم الممرضة (لا تُترك وحدها)، وإبلاغ رئيس القسم أو المسار المعتمد وفق سياسة السلوك. لا تُحلّ المسألة باعتذار شفهي فقط إذا تكررت، فالمطلوب مسار منظم وعادل ينظر إلى نمط السلوك لا إلى واقعة واحدة.", en:"<b>Afterward:</b> support the nurse (she's not left alone), and notify the department head or the approved pathway per the conduct policy. The matter isn't resolved by a verbal apology alone if it recurs — what's needed is a structured, fair process examining the behavioral pattern, not a single incident."},
+          {ar:"<b>مبدأ:</b> الأمان النفسي للعاملين شرط ليبلّغوا عن الأخطاء، والسكوت خوفًا من الصراخ يرفع المخاطر.", en:"<b>Principle:</b> psychological safety for staff is a precondition for them to report errors, and silence out of fear of shouting raises risk."}
+        ]}
+      ]
+    },
+    {
+      icon:"7️⃣",
+      title:{ar:"قنوات المعالجة المناسبة لكل حالة", en:"The Appropriate Escalation Channel for Each Case"},
+      sections:[
+        {icon:"📬", heading:{ar:"خمس حالات وقناتها", en:"Five Case Types and Their Channel"}, table:{
+          headers:{ar:["الحالة","القناة"], en:["Case","Channel"]},
+          rows:[
+            {ar:["خلاف مهني مبكر","حوار مباشر وخطوات خفض التصعيد"], en:["Early professional disagreement","Direct dialogue and de-escalation steps"]},
+            {ar:["تعثر الحوار أو خلاف بين مهنتين","رئيس القسم أو مشرف محايد، وتيسير حوار"], en:["Stalled dialogue, or conflict between two professions","The department head or a neutral supervisor, facilitating dialogue"]},
+            {ar:["سلوك مقوّض أو مسيء أو تمييز","سياسة السلوك والموارد البشرية والجودة، مع حفظ الحقوق"], en:["Undermining, abusive, or discriminatory behavior","The conduct policy, HR, and quality, with rights preserved"]},
+            {ar:["أثر على سلامة مريض","بلاغ حادث وتصعيد حسب المسار، وتحليل لاحق على مستوى النظام"], en:["Impact on patient safety","An incident report and pathway escalation, with later system-level analysis"]},
+            {ar:["نمط متكرر لدى فرد","تقييم مهني ودعم أو إجراء بحسب السياسات"], en:["A recurring pattern in one individual","Professional evaluation and support, or action per policy"]}
+          ]
+        }, points:[
+          {ar:"هذا الجدول هو الخلاصة العملية للمحاضرة: اختيار القناة الصحيحة لا يعتمد على 'من كان صوته أعلى' بل على مستوى الخلاف وأثره — وأهم خط فاصل هو: هل مسّ الأمر سلامة مريض؟ فإن كان كذلك، فالقناة دائمًا بلاغ حادث ومسار تصعيد رسمي، مهما بدا الموقف بسيطًا في ظاهره.", en:"This table is the lecture's practical takeaway: choosing the right channel doesn't depend on 'whose voice was louder' but on the conflict's level and impact — and the most important dividing line is: did it touch patient safety? If so, the channel is always an incident report and a formal escalation pathway, however simple the situation may appear on the surface."}
+        ]}
+      ]
+    }
+  ],
+  reviewBank: {
+    tf: [
+      {ar:"وفق تصنيف المستويات الثلاثة، 'خلاف مهني عادي' و'خلاف يمس سلامة مريض' يُعالَجان بنفس الطريقة: حوار محترم وقرار من صاحب المسؤولية.", en:"Per the three-level classification, 'ordinary professional disagreement' and 'patient-safety-related conflict' are handled the same way: respectful dialogue and a decision by the accountable party.", a:false, expAr:"خطأ — خلاف سلامة المريض لا يُحسم بالتسوية أو الحوار العادي؛ يتطلب توقفًا واستيضاحًا وتصعيدًا حسب المسار المعتمد.", expEn:"False — patient-safety conflict isn't settled by compromise or ordinary dialogue; it requires stopping, clarifying, and escalating per the approved pathway."},
+      {ar:"يجوز تدوين تفاصيل الخلاف الشخصي بين ممرضتين في السجل الطبي للمريض لتوثيق الموقف.", en:"It's acceptable to document the details of a personal conflict between two nurses in the patient's medical record to record the incident.", a:false, expAr:"خطأ — السجل الطبي للحالة السريرية فقط؛ الخلافات الشخصية تُعالَج عبر القنوات الإدارية ونظام البلاغات.", expEn:"False — the medical record is for the clinical case only; personal conflicts are handled through administrative channels and the incident reporting system."},
+      {ar:"القاعدة الذهبية في الصحة تنص على أنه إذا مسّ الخلاف سلامة المريض، فالأسلوب الصحيح هو التجنب المؤقت حتى تهدأ الأعصاب.", en:"The golden rule in healthcare states that if conflict touches patient safety, the correct style is temporary avoidance until tempers cool.", a:false, expAr:"خطأ — الأسلوب الصحيح هو التوقف والتحقق والتصعيد، وليس التجنب أو التكيّف أبدًا عندما تُمسّ سلامة المريض.", expEn:"False — the correct style is to stop, verify, and escalate; avoiding or accommodating is never appropriate when patient safety is at stake."},
+      {ar:"أداة DESC (Describe, Express, Suggest, Consequences) مأخوذة من حزمة TeamSTEPPS وتُستخدم للمواجهة المهنية المحترمة بشأن سلوك أو موقف.", en:"The DESC tool (Describe, Express, Suggest, Consequences) comes from the TeamSTEPPS package and is used for respectful professional confrontation about a behavior or situation.", a:true, expAr:"صحيح.", expEn:"True."},
+      {ar:"وفق Fisher وUry في كتاب Getting to Yes، ينبغي التركيز على المواقف المُعلنة للطرفين لا على المصالح الكامنة خلفها.", en:"Per Fisher and Ury in Getting to Yes, the focus should be on the parties' stated positions, not the underlying interests behind them.", a:false, expAr:"خطأ — المبدأ هو العكس: التركيز على المصالح لا المواقف، لأن المصالح الكامنة هي ما يفتح خيارات مشتركة حقيقية.", expEn:"False — the principle is the opposite: focus on interests, not positions, because the underlying interests are what open up real shared options."},
+      {ar:"نموذج Glasl للتصاعد يصف تسع مراحل موزّعة على ثلاثة مستويات (مبكر، متوسط، متأخر).", en:"Glasl's escalation model describes nine stages distributed across three levels (early, medium, late).", a:true, expAr:"صحيح.", expEn:"True."}
+    ],
+    mcq: [
+      {ar:"طبيب يصرخ على ممرضة أمام المرضى — إلى أي مستوى يصنَّف هذا الموقف؟", en:"A physician shouting at a nurse in front of patients — which level does this situation fall into?",
+       optionsAr:["خلاف مهني عادي","سلوك مُقوِّض لثقافة السلامة","خلاف يمس سلامة مريض مباشرة فقط","لا يصنَّف ضمن أي مستوى"], optionsEn:["Ordinary professional disagreement","Undermining behavior against the safety culture","Only a direct patient-safety conflict","Doesn't fall into any category"],
+       correct:1, expAr:"الصراخ أمام المريض ينتهك مدونة السلوك المهني، فهو سلوك مُقوِّض يُعالَج عبر سياسة السلوك والمسار الرسمي.", expEn:"Shouting in front of a patient violates the professional code of conduct, making it undermining behavior handled via the conduct policy and formal pathway."},
+      {ar:"ما الأسلوب من أساليب Thomas-Kilmann الذي لا يجوز استخدامه أبدًا لتأجيل مسألة تمس مريضًا؟", en:"Which Thomas-Kilmann style must never be used to delay a patient-related matter?",
+       optionsAr:["المنافسة (Competing)","التعاون (Collaborating)","التجنب (Avoiding)","التسوية في الجدولة"], optionsEn:["Competing","Collaborating","Avoiding","Compromising on scheduling"],
+       correct:2, expAr:"التجنب يناسب تهدئة انفعال مؤقتًا فقط، ولا يُستخدم أبدًا لتأجيل مسألة تمس مريضًا.", expEn:"Avoiding fits only for temporarily cooling an emotional moment, and must never be used to delay a patient-related matter."},
+      {ar:"في خطوات خفض التصعيد الخمس، ما الخطوة التي تُعيد الحوار إلى 'المريض' كمصلحة مشتركة؟", en:"In the five de-escalation steps, which step reframes the conversation around 'the patient' as a shared interest?",
+       optionsAr:["أوقف","هيّئ المكان","أعد الصياغة","اتفق وتابع"], optionsEn:["Stop","Prepare the setting","Reframe","Agree and follow up"],
+       correct:2, expAr:"خطوة 'أعد الصياغة' تنقل الحوار من الموقف الشخصي إلى المصلحة المشتركة: مريض آمن.", expEn:"The 'Reframe' step shifts the conversation from personal positions to the shared interest: a safe patient."},
+      {ar:"في أداة DESC، ما الحرف الذي يمثّل اقتراح بديل محدد؟", en:"In the DESC tool, which letter represents suggesting a specific alternative?",
+       optionsAr:["D","E","S","C"], optionsEn:["D","E","S","C"],
+       correct:2, expAr:"S يرمز إلى Suggest: اقتراح بديل محدد مثل 'هل تدخل الطلب في النظام قبل التنفيذ؟'", expEn:"S stands for Suggest: proposing a specific alternative, such as 'could you enter the order in the system before it's carried out?'"},
+      {ar:"ممرضة تقول 'لن أستلم المريض قبل اكتمال الملف' — ما المصلحة الكامنة وراء هذا الموقف؟", en:"A nurse says 'I won't take the patient until the file is complete' — what is the underlying interest behind this position?",
+       optionsAr:["رغبتها في إنهاء الوردية بسرعة","خوفها من مفاجآت في الليل","رفضها العمل مع الطاقم الليلي","عدم ثقتها بزميلتها شخصيًا"], optionsEn:["Wanting to finish her shift quickly","Fear of overnight surprises","Refusing to work with the night team","Personal distrust of her colleague"],
+       correct:1, expAr:"المصلحة الكامنة هي الخوف من مفاجآت في الليل، وتُحل بخيار مشترك مثل قائمة تحقق للتسليم.", expEn:"The underlying interest is fear of overnight surprises, resolved with a shared option like a handoff checklist."},
+      {ar:"في سيناريو 'تسليم المناوبة'، ما السبب النظامي الذي يجب النظر فيه بدل لوم الفرد وحده؟", en:"In the 'Shift Handoff' scenario, what systemic cause should be examined instead of blaming the individual alone?",
+       optionsAr:["نقص الكادر ليلاً","كسل الممرضة الليلية","غياب برنامج تدريبي","ضعف تقنية التوثيق فقط"], optionsEn:["Overnight staffing shortage","The night nurse's laziness","Absence of a training program","Weak documentation technology alone"],
+       correct:0, expAr:"يُنظر في نقص الكادر (الممرضة وحدها عن ثمانية مرضى طوال الليل) كسبب نظامي كامن وراء تعثر التوثيق.", expEn:"Staffing shortage (the nurse alone covering eight patients overnight) is examined as the systemic cause underlying the documentation lapse."}
+    ],
+    fill: [
+      {ar:"الباحث الذي وصف نموذجًا تصاعديًا للنزاع من تسع مراحل على ثلاثة مستويات هو ______.", en:"The researcher who described a nine-stage, three-level conflict-escalation model is ______.", a:"Friedrich Glasl"},
+      {ar:"نموذج ______ يصف خمسة أساليب للتعامل مع النزاع: المنافسة، التعاون، التسوية، التجنب، والتكيّف.", en:"The ______ model describes five conflict-handling styles: Competing, Collaborating, Compromising, Avoiding, and Accommodating.", a:"Thomas-Kilmann"},
+      {ar:"في أداة DESC، الحرف الأخير C يرمز إلى ______، أي ما يترتب على الاتفاق أو عدمه.", en:"In the DESC tool, the final letter C stands for ______, i.e., what follows from agreement or its absence.", a:"النتيجة / Consequences"},
+      {ar:"المبدأ الذي ينص على التركيز على المصالح لا المواقف جاء في كتاب ______ لمؤلفَيه Fisher وUry.", en:"The principle of focusing on interests rather than positions comes from the book ______ by Fisher and Ury.", a:"Getting to Yes"},
+      {ar:"تنبيه اللجنة المشتركة رقم 40 الصادر عام ______ ربط السلوكيات المُقوِّضة بتراجع التواصل والمخاطر على المرضى.", en:"Joint Commission Sentinel Event Alert #40, issued in ______, linked undermining behaviors to deteriorating communication and patient risk.", a:"2008"},
+      {ar:"القاعدة التي تمنع تدوين الخلافات الشخصية بين العاملين داخل ملف المريض تنص على أن السجل الطبي مخصص فقط لـ ______.", en:"The rule preventing documentation of personal staff conflicts in the patient file states the medical record is reserved only for ______.", a:"الحالة السريرية / the clinical case"}
+    ],
+    short: [
+      {ar:"اذكر المستويات الثلاثة لتصنيف الخلاف في المؤسسات الصحية، مع مثال لكل منها.", en:"Name the three conflict-classification levels in healthcare organizations, with an example of each.",
+       aAr:"خلاف مهني عادي (رأيان في خطة متابعة غير حرجة)، سلوك مُقوِّض (طبيب يصرخ على ممرضة أمام المرضى)، وخلاف يمس سلامة مريض (رفض مراجعة جرعة يشك الصيدلي في أمانها).",
+       aEn:"Ordinary professional disagreement (two opinions on a non-critical follow-up plan), undermining behavior (a physician shouting at a nurse in front of patients), and patient-safety-related conflict (refusing to review a dose the pharmacist suspects is unsafe)."},
+      {ar:"لماذا يُعدّ أسلوبا 'التجنب' و'التكيّف' غير مقبولَين عندما يمسّ الخلاف سلامة المريض؟", en:"Why are 'Avoiding' and 'Accommodating' unacceptable when a conflict touches patient safety?",
+       aAr:"لأن القاعدة الذهبية في الصحة تنص على أن مسائل سلامة المريض لا تُحسم بالتسوية أو التأجيل؛ فالتجنب قد يؤخر اكتشاف خطأ، والتكيّف قد يعني قبول 'نصف أمان' غير مقبول أبدًا.",
+       aEn:"Because the golden rule in healthcare states patient-safety matters aren't settled by compromise or delay; avoiding may delay catching an error, and accommodating may mean accepting unacceptable 'half-safety'."},
+      {ar:"طبّق أداة DESC على موقف: ممرضة تلاحظ أن طبيبًا طلب دواءً شفهيًا مرتين دون توثيقه في النظام.", en:"Apply the DESC tool to a situation: a nurse notices a physician verbally requested a medication twice without documenting it in the system.",
+       aAr:"D: 'طلبتَ الجرعة شفهيًا مرتين دون كتابتها'. E: 'أنا قلقة من الخطأ في الفهم'. S: 'هل تدخل الطلب في النظام قبل التنفيذ؟'. C: 'بذلك نحمي المريض ونحمي أنفسنا، وإلا سأرفع الأمر للمشرف'.",
+       aEn:"D: 'You requested the dose verbally twice without entering it'. E: 'I'm worried about a misunderstanding'. S: 'Could you enter the order in the system before it's carried out?'. C: 'That protects the patient and us — otherwise I'll raise it with the supervisor'."},
+      {ar:"حوّل الموقف 'أريد السرير لمريضي الآن' إلى مصلحة كامنة ثم إلى خيار مشترك موضوعي.", en:"Convert the position 'I want the bed for my patient now' into an underlying interest, then an objective shared option.",
+       aAr:"المصلحة الكامنة: 'حالته تتدهور في الطوارئ'. الخيار المشترك الموضوعي: تطبيق أولوية الحالة وفق سياسة إدارة الأسرّة المعتمدة بدل حسم الأمر بمن يطلب أولًا أو أعلى صوتًا.",
+       aEn:"Underlying interest: 'his condition is deteriorating in the ER'. Objective shared option: applying case priority per the approved bed-management policy, instead of settling it by who asked first or loudest."},
+      {ar:"ما الفرق بين معالجة 'خلاف مهني مبكر' ومعالجة 'سلوك مقوّض أو مسيء' من حيث القناة المناسبة؟", en:"What's the difference in appropriate channel between handling an 'early professional disagreement' and 'undermining or abusive behavior'?",
+       aAr:"الخلاف المهني المبكر يُعالَج بحوار مباشر وخطوات خفض التصعيد بين الطرفين؛ أما السلوك المقوّض أو المسيء فيتطلب تدخل سياسة السلوك والموارد البشرية والجودة مع حفظ الحقوق، لا حوارًا ثنائيًا فقط.",
+       aEn:"Early professional disagreement is handled through direct dialogue and de-escalation steps between the parties; undermining or abusive behavior requires the conduct policy, HR, and quality to intervene with rights preserved, not just bilateral dialogue."},
+      {ar:"في سيناريو 'الصراخ أمام المرضى'، لماذا لا تكفي الاعتذار الشفهي وحده إذا تكرر السلوك؟", en:"In the 'Shouting in Front of Patients' scenario, why isn't a verbal apology alone sufficient if the behavior recurs?",
+       aAr:"لأن تكرار السلوك يشير إلى نمط لا واقعة عابرة، ويتطلب مسارًا منظمًا وعادلًا يراجع النمط السلوكي عبر سياسة السلوك، لا مجرد معالجة كل واقعة بشكل منفصل باعتذار.",
+       aEn:"Because a recurring behavior signals a pattern, not an isolated incident, requiring a structured, fair process reviewing the behavioral pattern through the conduct policy, rather than handling each incident separately with an apology."}
+    ]
+  },
+  quizQuestions: [
+    {ar:"وفق المستويات الثلاثة لتصنيف الخلاف، خلاف يمس سلامة المريض يُحسم بالتسوية السريعة بين الطرفين.", en:"Per the three-level conflict classification, a conflict touching patient safety is settled by quick compromise between the parties.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"يجوز تدوين تفاصيل خلاف شخصي بين عاملَين في السجل الطبي للمريض لتوثيق الموقف رسميًا.", en:"It is acceptable to document the details of a personal conflict between two staff members in the patient's medical record for official record-keeping.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"ما الأسلوب من أساليب Thomas-Kilmann الذي يناسب حالة طوارئ سريرية أو مبدأ سلامة غير قابل للتفاوض؟", en:"Which Thomas-Kilmann style fits a clinical emergency or a non-negotiable safety principle?", optionsAr:["التجنب","التكيّف","المنافسة","التسوية"], optionsEn:["Avoiding","Accommodating","Competing","Compromising"], correct:2},
+    {ar:"خطوة 'أوقف' في نموذج خفض التصعيد الخمس تعني إنهاء أي إجراء سريري حرج قبل الدخول في الحوار إن كان المريض في خطر.", en:"The 'Stop' step in the five-step de-escalation model means finishing any critical clinical procedure before engaging in dialogue if the patient is at risk.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"في أداة DESC، الحرف D يرمز إلى وصف الواقعة بمعلومات محددة لا بأحكام عامة أو اتهامات.", en:"In the DESC tool, the letter D stands for describing the incident with specific information, not general judgments or accusations.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"وفق Fisher وUry، المبدأ الصحيح هو التركيز على المواقف المُعلنة لا على المصالح الكامنة خلفها.", en:"Per Fisher and Ury, the correct principle is focusing on stated positions, not the underlying interests behind them.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"طبيب يصرخ على ممرضة أمام مريض وأسرته يُصنَّف ضمن 'خلاف مهني عادي' ويُترك للطرفين لحله بأنفسهما.", en:"A physician shouting at a nurse in front of a patient and family is classified as an 'ordinary professional disagreement' and left for the two parties to resolve themselves.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"نموذج Glasl يصف كيف يتصاعد النزاع عبر مستويات (مبكر، متوسط، متأخر) مع تغيّر العلامات والمعالجة المناسبة في كل مستوى.", en:"Glasl's model describes how conflict escalates across levels (early, medium, late), with changing signs and appropriate handling at each level.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"في سيناريو تسليم المناوبة، السبب النظامي الذي يجب فحصه هو نقص الكادر ليلاً، لا تكاسل الممرضة الليلية وحدها.", en:"In the shift-handoff scenario, the systemic cause to examine is overnight staffing shortage, not the night nurse's laziness alone.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"قناة معالجة 'أثر على سلامة مريض' هي بلاغ حادث وتصعيد حسب المسار المعتمد، وليست حوارًا مباشرًا غير موثَّق بين الطرفين فقط.", en:"The handling channel for 'impact on patient safety' is an incident report and escalation per the approved pathway, not merely an undocumented direct conversation between the parties.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0}
   ]
 }
 
