@@ -649,11 +649,22 @@ const lectures = [
     durationAr: "ساعتان ونصف تدريبية", durationEn: "2.5 Training Hours",
     sectionsAr: "شرح + مراجعة بـ 4 أنماط + اختبار مقيّم + لوحة تحكم",
     sectionsEn: "Full explanation + 4 review types + quiz + dashboard"
+  },
+  {
+    status: "available",
+    isBuiltIn: true,
+    titleAr: "المحاضرة الحادية عشرة: منهج Lean في المؤسسات الصحية — من الهدر إلى بيئة عمل منظَّمة",
+    titleEn: "Lecture 11: Lean in Healthcare — From Waste to an Organized Work Environment",
+    descAr: "وحدة تطبيقية تغطي تعريف Lean (بلا هدر) والفرق بين الهدر القابل للإزالة الكاملة والتباين القابل للتقليل فقط، نبذة تاريخية من الإنتاج الحرفي إلى Lean Enterprise، تحديد القيمة من منظور المريض وتصنيف الأنشطة (مضيف للقيمة / غير مضيف / غير مضيف لكن ضروري) مع تمرين حسابي على نسبة الوقت المضيف للقيمة في رحلة مريض فعلية، أنواع الهدر السبعة (TIMWOOD) وهدرا عدم استثمار المواهب وغياب السلامة، منهجية 5S بخطواتها الخمس وتفاصيل كل خطوة (الفرز بتصنيف ABC والبطاقة الحمراء، والتنظيم، والتنظيف، والتنميط، والتثبيت) وأدواتها الإحدى عشرة، والإدارة المرئية (Visual Control) بسلسلتها الخماسية ومجالات استخدامها مع حالة تطبيقية على فرز النفايات.",
+    descEn: "A practical module covering the Lean definition (zero waste) and the distinction between waste, which can be fully eliminated, and variation, which can only be reduced; a historical overview from craft production to the Lean Enterprise; defining value from the patient's perspective and classifying activities (value-added / non-value-added / essential non-value-added) with a worked time-calculation exercise on an actual patient journey; the seven wastes (TIMWOOD) plus under-use of talent and lack of safety as two additional wastes; the 5S methodology's five steps in detail (Sort with ABC classification and the Red Tag, Set, Shine, Standardize, Sustain) and its eleven supporting tools; and Visual Control's five-link chain and areas of use, with a worked waste-sorting case study.",
+    durationAr: "ثلاث ساعات تدريبية", durationEn: "3 Training Hours",
+    sectionsAr: "شرح + مراجعة بـ 4 أنماط + اختبار مقيّم + لوحة تحكم",
+    sectionsEn: "Full explanation + 4 review types + quiz + dashboard"
   }
 ];
 
-// المحاضرات من 11 إلى 25: محجوبة العناوين والمرفقات
-for(let i = 11; i <= 25; i++){
+// المحاضرات من 12 إلى 25: محجوبة العناوين والمرفقات
+for(let i = 12; i <= 25; i++){
   lectures.push({
     status: "coming",
     titleAr: "", titleEn: "", descAr: "", descEn: "",
@@ -2547,6 +2558,227 @@ const lectureContent = {
     {ar:"نموذج Glasl يصف كيف يتصاعد النزاع عبر مستويات (مبكر، متوسط، متأخر) مع تغيّر العلامات والمعالجة المناسبة في كل مستوى.", en:"Glasl's model describes how conflict escalates across levels (early, medium, late), with changing signs and appropriate handling at each level.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
     {ar:"في سيناريو تسليم المناوبة، السبب النظامي الذي يجب فحصه هو نقص الكادر ليلاً، لا تكاسل الممرضة الليلية وحدها.", en:"In the shift-handoff scenario, the systemic cause to examine is overnight staffing shortage, not the night nurse's laziness alone.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
     {ar:"قناة معالجة 'أثر على سلامة مريض' هي بلاغ حادث وتصعيد حسب المسار المعتمد، وليست حوارًا مباشرًا غير موثَّق بين الطرفين فقط.", en:"The handling channel for 'impact on patient safety' is an incident report and escalation per the approved pathway, not merely an undocumented direct conversation between the parties.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0}
+  ]
+},
+
+/* ---------------- LECTURE 11 ---------------- */
+10: {
+  lectureId: 'Lecture11_LeanHealthcare',
+  modules: [
+    {
+      icon:"1️⃣",
+      title:{ar:"ما هو Lean؟ التعريف والخلفية التاريخية", en:"What is Lean? Definition and Historical Background"},
+      sections:[
+        {icon:"📏", heading:{ar:"التعريف: بلا هدر", en:"Definition: Zero Waste"}, points:[
+          {ar:"Lean تعني حرفيًا 'بلا دهون'، أي بلا هدر. <b>الفرق الجوهري:</b> الهدر يمكن إزالته بالكامل، أما التباين (Variation) — وهو ما تناولناه بالتفصيل في محاضرة SPC — فلا يمكن إزالته بالكامل لكن يمكن تقليله كثيرًا.", en:"Lean literally means 'without fat', i.e., without waste. <b>The core distinction:</b> waste can be fully eliminated, while variation — covered in depth in the SPC lecture — can never be fully eliminated but can be substantially reduced."},
+          {ar:"بحسب Barbara Wheat، المنشأة الرشيقة (Lean) تقوم على أن أي مكان يُنجَز فيه عمل يتولّد فيه هدر، وتنظّم عملياتها بالتركيز المستمر على اكتشاف الهدر وإزالته.", en:"Per Barbara Wheat, a lean organization operates on the premise that wherever work happens, waste is generated, and it organizes its processes around continuously discovering and eliminating that waste."},
+          {ar:"<b>فوائد Lean في المستشفى:</b> تحسين الجودة، تحسين الخدمات، تحسين السلامة، رضا الموظفين، وخفض التكاليف.", en:"<b>Benefits of Lean in the hospital:</b> improved quality, improved services, improved safety, staff satisfaction, and reduced costs."}
+        ]},
+        {icon:"🏭", heading:{ar:"نبذة تاريخية: من الإنتاج الحرفي إلى Lean Enterprise", en:"Historical Overview: From Craft Production to the Lean Enterprise"}, table:{
+          headers:{ar:["الفترة","النظام","أبرز ما ورد"], en:["Period","System","Key Characteristics"]},
+          rows:[
+            {ar:["1885","الإنتاج الحرفي","مهارة عالية، لكن معدلات إنتاج منخفضة وتكلفة عالية"], en:["1885","Craft Production","High skill, but low output rates and high cost"]},
+            {ar:["1913","الإنتاج الضخم","خط إنتاج متحرك وإنتاج عالٍ، لكن مشكلات جودة مستمرة ونماذج غير مرنة"], en:["1913","Mass Production","A moving production line and high output, but persistent quality problems and inflexible models"]},
+            {ar:["1955–1990","نظام تويوتا للإنتاج","العامل حلّال للمشكلات، وتقليل المخزون، وإزالة الهدر"], en:["1955–1990","The Toyota Production System","The worker as problem-solver, reduced inventory, and waste elimination"]},
+            {ar:["1993 فصاعدًا","Lean Enterprise","تطبيق Lean على كل وظائف سلسلة القيمة وتحقيق قيمة لكل أصحاب المصلحة"], en:["1993 onward","Lean Enterprise","Applying Lean across every value-chain function, creating value for all stakeholders"]}
+          ]
+        }, points:[
+          {ar:"يرتبط تطور نظام تويوتا للإنتاج تاريخيًا بعائلة توتا، ومنها Sakichi Toyoda وKiichiro Toyoda، اللذان يُنسب إليهما إرساء كثير من مبادئه المبكرة.", en:"The historical development of the Toyota Production System is linked to the Toyoda family, including Sakichi Toyoda and Kiichiro Toyoda, credited with establishing many of its early principles."}
+        ]},
+        {icon:"🎯", heading:{ar:"تحديد القيمة من منظور المريض (Define Value)", en:"Defining Value From the Patient's Perspective"}, points:[
+          {ar:"سؤال جوهري: ما الذي يرفع رضا المريض؟ قصر الانتظار للاستشارة؟ أم التواصل الجيد وشرح العلاج؟ <b>القيمة يحددها المريض لا المنشأة</b> — وهذا مبدأ جوهري يسبق أي محاولة لتحسين عملية.", en:"A core question: what raises patient satisfaction? Shorter wait times for a consultation? Or good communication and treatment explanation? <b>Value is defined by the patient, not the organization</b> — a fundamental principle preceding any attempt at process improvement."},
+          {ar:"تُصنَّف الأنشطة إلى ثلاث فئات: <b>مضيف للقيمة (Value Added)</b>، و<b>غير مضيف (Non-Value Added)</b>، و<b>غير مضيف لكن ضروري (Essential NVA)</b>. في رحلة المريض، تُعدّ خدمات مثل رؤية الطبيب والعلاج والأشعة وصرف الدواء والدفع أنشطة مضيفة للقيمة، بينما الانتظار بينها أنشطة غير مضيفة.", en:"Activities are classified into three categories: <b>Value Added</b>, <b>Non-Value Added</b>, and <b>Essential Non-Value Added</b>. In the patient journey, services such as seeing the physician, treatment, imaging, dispensing medication, and payment are value-added activities, while the waiting between them is non-value-added."}
+        ]},
+        {icon:"🧮", heading:{ar:"تمرين حسابي: نسبة الوقت المضيف للقيمة في رحلة مريض فعلية", en:"Worked Exercise: Value-Added Time Percentage in an Actual Patient Journey"}, table:{
+          headers:{ar:["الخطوة","الدقائق","التصنيف"], en:["Step","Minutes","Classification"]},
+          rows:[
+            {ar:["انتظار التسجيل","25","غير مضيف (انتظار)"], en:["Waiting for registration","25","Non-value-added (waiting)"]},
+            {ar:["التسجيل","3","ضروري غير مضيف"], en:["Registration","3","Essential non-value-added"]},
+            {ar:["انتظار الطبيب","40","غير مضيف"], en:["Waiting for the physician","40","Non-value-added"]},
+            {ar:["الكشف","10","مضيف"], en:["The examination","10","Value-added"]},
+            {ar:["انتظار المختبر","30","غير مضيف"], en:["Waiting for the lab","30","Non-value-added"]},
+            {ar:["سحب العينة","5","مضيف"], en:["Sample collection","5","Value-added"]},
+            {ar:["انتظار النتيجة","60","غير مضيف"], en:["Waiting for the result","60","Non-value-added"]},
+            {ar:["مراجعة النتيجة مع الطبيب","5","مضيف"], en:["Reviewing the result with the physician","5","Value-added"]},
+            {ar:["انتظار الصيدلية","20","غير مضيف"], en:["Waiting at the pharmacy","20","Non-value-added"]},
+            {ar:["صرف الدواء","5","مضيف"], en:["Dispensing the medication","5","Value-added"]}
+          ]
+        }, points:[
+          {ar:"إجمالي الانتظار: 175 دقيقة. إجمالي الزيارة: 203 دقائق. الوقت المضيف للقيمة: 25 دقيقة فقط، أي نحو <b>12%</b> من زمن الزيارة الكلي.", en:"Total waiting: 175 minutes. Total visit: 203 minutes. Value-added time: only 25 minutes, roughly <b>12%</b> of the total visit duration."},
+          {ar:"<b>الرسالة الجوهرية:</b> المشكلة في الغالب تكمن في الفراغات بين الخطوات لا في الخطوات نفسها — فتحسين سرعة الكشف أو سحب العينة (الأنشطة المضيفة) يحقق مكسبًا محدودًا مقارنة بمعالجة أوقات الانتظار الثلاثة الكبرى بين الخطوات.", en:"<b>The core message:</b> the problem usually lies in the gaps between steps, not in the steps themselves — speeding up the examination or sample collection (the value-added activities) yields limited gains compared with tackling the three large inter-step waiting periods."}
+        ]}
+      ]
+    },
+    {
+      icon:"2️⃣",
+      title:{ar:"الهدر (Muda): سبعة أنواع معروفة وهدران إضافيان", en:"Waste (Muda): Seven Known Types Plus Two Additional Wastes"},
+      sections:[
+        {icon:"🔤", heading:{ar:"السبعة المعروفة (TIMWOOD)", en:"The Seven Known Wastes (TIMWOOD)"}, table:{
+          headers:{ar:["الحرف","الهدر","التعريف","مثال في المستشفى"], en:["Letter","Waste","Definition","Hospital Example"]},
+          rows:[
+            {ar:["T","النقل (Transportation)","حركة غير ضرورية للمواد بين العمليات","نقل العينات يدويًّا بين مبنيين متباعدين"], en:["T","Transportation","Unnecessary movement of materials between processes","Manually transporting samples between two distant buildings"]},
+            {ar:["I","المخزون (Inventory)","مواد أو معلومات أكثر من اللازم","تكديس أدوية تقترب من الانتهاء، وطلبات متراكمة بلا معالجة"], en:["I","Inventory","More material or information than needed","Stockpiling near-expiry medications, and unprocessed accumulated orders"]},
+            {ar:["M","الحركة (Motion)","حركة غير ضرورية للأشخاص والمعدات","ممرضة تبحث عن جهاز قياس سكر"], en:["M","Motion","Unnecessary movement of people and equipment","A nurse searching for a glucometer"]},
+            {ar:["W","الانتظار (Waiting)","وقت غير منتج بسبب نقص مواد أو أشخاص أو معدات","مريض ينتظر نتيجة أو طبيبًا"], en:["W","Waiting","Unproductive time due to missing materials, people, or equipment","A patient waiting for a result or a physician"]},
+            {ar:["O","الإنتاج الزائد (Overproduction)","إنتاج أكثر مما تحتاجه الخطوة التالية","طلب تحاليل روتينية لا يُنظر فيها"], en:["O","Overproduction","Producing more than the next step needs","Ordering routine tests that no one reviews"]},
+            {ar:["O","الإفراط في المعالجة (Over-processing)","أنشطة لا تضيف قيمة في نظر العميل","ثلاثة توقيعات على نموذج بسيط"], en:["O","Over-processing","Activities adding no value in the customer's eyes","Three signatures on a simple form"]},
+            {ar:["D","العيوب (Defect/Correction)","معالجة الأخطاء وإصلاحها","إعادة سحب عينة بسبب خطأ في الملصق"], en:["D","Defect/Correction","Handling and fixing errors","Redrawing a sample due to a labeling error"]}
+          ]
+        }, points:[
+          {ar:"الإنتاج الزائد قد يكون أسوأ أنواع الهدر لأنه <b>يغذي بقية الأنواع</b>: يولّد مخزونًا زائدًا، وحركة ونقلًا إضافيين، وانتظارًا لمعالجته. وهدر المخزون يشبهه لكنه يخص اقتناء المواد قبل الحاجة إليها تحديدًا لا إنتاجها.", en:"Overproduction may be the worst waste type because it <b>feeds all the other types</b>: it generates excess inventory, extra motion and transportation, and waiting for it to be processed. Inventory waste resembles it but specifically concerns acquiring materials before they're needed, not producing them."}
+        ]},
+        {icon:"➕", heading:{ar:"هدران إضافيان", en:"Two Additional Wastes"}, points:[
+          {ar:"<b>عدم استثمار المواهب (Under-use of Talent):</b> إغفال أفكار ومهارات الموظفين، فلا تُستثمر خبرتهم في تحسين العمل.", en:"<b>Under-use of Talent:</b> overlooking employees' ideas and skills, failing to leverage their expertise to improve the work."},
+          {ar:"<b>غياب السلامة (Lack of Safety):</b> أي ظرف أو ممارسة تعرّض المريض أو الموظف للخطر، وتُعدّ من أشد أنواع الهدر أثرًا في البيئة الصحية تحديدًا.", en:"<b>Lack of Safety:</b> any condition or practice exposing the patient or employee to risk, considered one of the most consequential waste types specifically in the healthcare environment."}
+        ]}
+      ]
+    },
+    {
+      icon:"3️⃣",
+      title:{ar:"منهجية 5S: الخطوات الخمس بالتفصيل", en:"The 5S Methodology: The Five Steps in Detail"},
+      sections:[
+        {icon:"🗝️", heading:{ar:"ما هي 5S ولماذا هي وسيلة لا غاية؟", en:"What is 5S, and Why is it a Means, Not an End?"}, points:[
+          {ar:"5S فلسفة وطريقة لتنظيم بيئة العمل وسير العمل لتحسين الكفاءة بإزالة الهدر وتحسين التدفق. <b>هي وسيلة وليست غاية</b>، وهدفها الأساسي تحسين بيئة العمل وتقليل الهدر.", en:"5S is a philosophy and method for organizing the work environment and workflow to improve efficiency by eliminating waste and improving flow. <b>It is a means, not an end</b>, and its fundamental goal is improving the work environment and reducing waste."},
+          {ar:"<b>أعراض غياب 5S:</b> صعوبة ترتيب أولويات العمل، ووقت طويل في البحث عن المستلزمات، وعبء عمل غير متوازن، وأخطاء، وإنتاجية منخفضة.", en:"<b>Symptoms of missing 5S:</b> difficulty prioritizing work, long time spent searching for supplies, unbalanced workload, errors, and low productivity."}
+        ]},
+        {icon:"5️⃣", heading:{ar:"الخطوات الخمس", en:"The Five Steps"}, table:{
+          headers:{ar:["الخطوة","اليابانية","الإنجليزية","بالعربية","جوهرها"], en:["Step","Japanese","English","Arabic","Essence"]},
+          rows:[
+            {ar:["S1","Seiri","Sort","تصنيف","إزالة غير الضروري، وتصنيف الأدوات إلى: ضروري، وغير ضروري، ومحتمل. وتخفيف عقلية 'تحسبًا'"], en:["S1","Seiri","Sort","Sort","Remove what's unnecessary, classifying tools into: necessary, unnecessary, and uncertain, while easing the 'just in case' mindset"]},
+            {ar:["S2","Seiton","Set","تنظيم","لكل شيء مكان ثابت، بمبدأ 'أرى المطلوب، أصل إليه بسهولة، أرجعه مكانه' (Can see, Can take out, Can return)"], en:["S2","Seiton","Set","Set in Order","A fixed place for everything, following the principle 'Can see, Can take out, Can return'"]},
+            {ar:["S3","Seiso","Shine","تنظيف","نظافة يومية، وجداول مناوبات، وأدوات نظافة، وصيانة دورية للأجهزة، وبطاقات تعريف"], en:["S3","Seiso","Shine","Shine","Daily cleaning, shift schedules, cleaning tools, periodic equipment maintenance, and identification labels"]},
+            {ar:["S4","Seiketsu","Standardize","تنميط","توحيد S1 إلى S3 في كل المنشأة بسياسات وإجراءات وقوائم مرور وتعليمات تشغيل وإشراك الموظفين في وضع المعايير"], en:["S4","Seiketsu","Standardize","Standardize","Unifying S1–S3 across the whole organization via policies, procedures, checklists, and operating instructions, with staff involved in setting the standards"]},
+            {ar:["S5","Shitsuke","Sustain","تثبيت","الحفاظ على S1 إلى S4 بالانضباط والالتزام والتمكين وتغيير الذهنية، وعلى الجميع معرفة القواعد"], en:["S5","Shitsuke","Sustain","Sustain","Maintaining S1–S4 through discipline, commitment, empowerment, and a mindset shift, with everyone knowing the rules"]}
+          ]
+        }},
+        {icon:"🔎", heading:{ar:"تفاصيل S1: كيف نفرز؟ — تصنيف ABC والبطاقة الحمراء", en:"S1 in Detail: How Do We Sort? — ABC Classification and the Red Tag"}, table:{
+          headers:{ar:["تكرار الاستخدام","الفئة","في متناول اليد","موقع قريب","موقع بعيد"], en:["Usage Frequency","Category","Within Arm's Reach","Nearby Location","Distant Location"]},
+          rows:[
+            {ar:["يوميًّا أو مرات في اليوم","A","نعم","ربما","لا"], en:["Daily or several times a day","A","Yes","Maybe","No"]},
+            {ar:["أسبوعيًّا","B","ربما","نعم","لا"], en:["Weekly","B","Maybe","Yes","No"]},
+            {ar:["شهريًّا أو ربع سنويًّا","C","لا","لا","نعم"], en:["Monthly or quarterly","C","No","No","Yes"]}
+          ]
+        }, points:[
+          {ar:"التصنيف يتم بحسب <b>تكرار الاستخدام</b>: ما يُستخدم كثيرًا يبقى قريبًا، وما يُستخدم أحيانًا يُحفظ بعيدًا، وما لا يُستخدم يُتخلص منه.", en:"Classification follows <b>usage frequency</b>: what's used often stays nearby, what's used occasionally is stored further away, and what's never used is discarded."},
+          {ar:"<b>البطاقة الحمراء (Red Tag)</b> تُستخدم عند الخلاف حول ضرورة عنصر ما: تُعلَّق عليه وتُسجَّل بياناته. إن لم يُستخدم خلال مدة محددة فهو غير ضروري — تذكر بعض المصادر شهرًا واحدًا، بينما تشير أخرى إلى مدة من شهر إلى ثلاثة أشهر بحسب قرار الفريق.", en:"The <b>Red Tag</b> is used when there's disagreement over whether an item is necessary: it's attached to the item and its details are logged. If it isn't used within a set period, it's deemed unnecessary — some sources cite one month, while others cite one to three months per the team's decision."}
+        ]},
+        {icon:"🪧", heading:{ar:"تفاصيل S2: ليست 'تجميلًا'", en:"S2 in Detail: Not Just 'Decoration'"}, points:[
+          {ar:"S2 تعني التفكير في <b>سير العمل</b> لا الجمال فقط. يتفق الزملاء بينهم على أين وكيف يُرتَّب الضروري. من أدواتها: التسمية، والترميز اللوني، والترقيم، وتقسيم المناطق.", en:"S2 means thinking about the <b>workflow</b>, not just aesthetics. Colleagues agree among themselves on where and how the necessary items are arranged. Its tools include labeling, color coding, numbering, and zone division."}
+        ]},
+        {icon:"🧽", heading:{ar:"تفاصيل S3 وS4 وS5", en:"S3, S4, and S5 in Detail"}, points:[
+          {ar:"<b>S3 (تنظيف):</b> تنظيف الأرضيات والنوافذ والجدران، وأجهزة المكاتب والأجهزة الطبية والأثاث، مع جدول تنظيف وصيانة متّبع. ويخلق ملكية وفخرًا بالمكان.", en:"<b>S3 (Shine):</b> cleaning floors, windows, and walls, as well as office equipment, medical devices, and furniture, following a consistent cleaning and maintenance schedule. It builds a sense of ownership and pride in the space."},
+          {ar:"<b>S4 (تنميط):</b> يؤدي إلى 'توازن النشاط' ويسهّل تطبيق S1 إلى S3 ويشرك الجميع. من أمثلته: قوائم مرور، وتعليمات تشغيل، وترميز لوني، وعلامات تحذيرية، وعربة الطوارئ الموحدة التجهيز.", en:"<b>S4 (Standardize):</b> achieves 'activity balance', makes applying S1–S3 easier, and involves everyone. Examples include checklists, operating instructions, color coding, warning signs, and a uniformly stocked emergency cart."},
+          {ar:"<b>S5 (تثبيت):</b> يتجسد عمليًا في 'ركن 5S' لإعلان ما أُنجز، وإعلان الإنجازات والتقييم وخطط التدريب والقواعد.", en:"<b>S5 (Sustain):</b> practically embodied in a '5S corner' announcing accomplishments, evaluations, training plans, and the rules."}
+        ]},
+        {icon:"🧰", heading:{ar:"أدوات 5S الإحدى عشرة ومواضع استخدامها", en:"5S's Eleven Tools and Where They're Used"}, table:{
+          headers:{ar:["الأداة","تفيد في","الوصف"], en:["Tool","Helps With","Description"]},
+          rows:[
+            {ar:["البطاقة الحمراء Red Tag","S1","تحديد الضروري من غيره عند الخلاف"], en:["Red Tag","S1","Identifying the necessary from the unnecessary when there's disagreement"]},
+            {ar:["المحاذاة Alignment","S2","تحسين الترتيب والشكل للملفات والأجهزة"], en:["Alignment","S2","Improving the arrangement and appearance of files and equipment"]},
+            {ar:["كروت التعريف Labeling","S2 وS4","تمييز كل صنف عن المجاور، خصوصًا على الأرفف والأدراج"], en:["Labeling","S2 & S4","Distinguishing each item from its neighbor, especially on shelves and drawers"]},
+            {ar:["التشريط Taping","S2 وS4","خط قطري على كعب الملفات لإعادتها لأماكنها"], en:["Taping","S2 & S4","A diagonal line across file spines to return them to their place"]},
+            {ar:["الترقيم والترتيب الأبجدي","S2","سرعة الوصول للمعلومة والمستلزم"], en:["Numbering & Alphabetical Order","S2","Fast access to information and supplies"]},
+            {ar:["العلامات التحذيرية Safety Signs","S2 وS4","تحذير من المواد الخطرة، ويوصى بالعلامات المتفق عليها"], en:["Safety Signs","S2 & S4","Warning of hazardous materials, using agreed-upon standard signs"]},
+            {ar:["اللوحات الإرشادية Signboard","S4","تحديد الأماكن والاتجاهات بلغة مفهومة للجميع"], en:["Signboards","S4","Identifying places and directions in language everyone understands"]},
+            {ar:["تحديد الأماكن Zone","S2 وS4","مكان تخزين كل جهاز، خصوصًا المتحركة منها"], en:["Zone Marking","S2 & S4","A storage location for each device, especially mobile ones"]},
+            {ar:["المحور X-Y","S2 وS4","ترتيب الإعلانات من الأقدم للأحدث وإزالة المنتهي"], en:["X-Y Axis","S2 & S4","Arranging notices from oldest to newest and removing expired ones"]},
+            {ar:["العلامات المصورة Symbols","S2 وS4","معرفة الأماكن بلا تعليمات مكتوبة"], en:["Symbols","S2 & S4","Identifying locations without written instructions"]},
+            {ar:["التكويد باللون Color Coding","S4","مثل فصل النفايات وتمييز أنواع الكانيولات وأرقام الملفات، مع اتباع الأدلة الوطنية"], en:["Color Coding","S4","Such as waste segregation and distinguishing cannula types and file numbers, following national guidelines"]},
+            {ar:["ركن 5S","S5","إعلان الإنجازات والتقييم وخطط التدريب والقواعد"], en:["The 5S Corner","S5","Announcing accomplishments, evaluation, training plans, and rules"]}
+          ]
+        }, points:[
+          {ar:"<b>مبادئ استخدام هذه الأدوات:</b> الاعتماد على الرؤية البصرية، وأدوات موحدة متفق عليها قبل التنفيذ ومعممة على كل الأقسام، وأن يعرفها الجميع ويتبعها.", en:"<b>Principles for using these tools:</b> reliance on visual perception, standardized tools agreed upon before implementation and applied across all departments, and everyone knowing and following them."}
+        ]}
+      ]
+    },
+    {
+      icon:"4️⃣",
+      title:{ar:"الإدارة المرئية (Visual Control)", en:"Visual Control"},
+      sections:[
+        {icon:"👁️", heading:{ar:"التعريف وسلسلة الإدارة المرئية", en:"Definition and the Visual Management Chain"}, points:[
+          {ar:"<b>التعريف:</b> نقل المعلومة بإشارات بصرية بدل النصوص، لتسريع الإدراك وزيادة الكفاءة والوضوح. وإذا كانت الأشياء مرئية بقيت حاضرة في الذهن، ويتشارك الجميع نظرة واحدة.", en:"<b>Definition:</b> conveying information through visual signals rather than text, to speed up perception and increase efficiency and clarity. When things are visible, they stay present in mind, and everyone shares a common view."},
+          {ar:"<b>سلسلة الإدارة المرئية:</b> رؤية ← إدراك ← حكم ← تواصل ← تصرف (حل المشكلة). كل حلقة تعتمد على سابقتها، فانقطاع 'الرؤية' مثلًا (إشارة غير واضحة) يعطّل السلسلة بأكملها.", en:"<b>The visual-management chain:</b> See → Perceive → Judge → Communicate → Act (solve the problem). Each link depends on the one before it, so a break in 'Seeing' (an unclear signal, say) disrupts the entire chain."},
+          {ar:"<b>شرطان بسيطان لنجاحها:</b> أن توجد قواعد متفق عليها، وأن يعرفها الجميع.", en:"<b>Two simple conditions for success:</b> agreed-upon rules must exist, and everyone must know them."},
+          {ar:"<b>مجالات استخدامها:</b> الجدولة والتسليم، والجودة، وأعمال الإنجاز، والمرافق، والمعدات والأدوات، وتحسين الأداء، وتدفق المواد.", en:"<b>Areas of use:</b> scheduling and handoffs, quality, completion of work, facilities, equipment and tools, performance improvement, and material flow."},
+          {ar:"<b>الفوائد:</b> تظهر المشكلة للجميع فيُصلَح فورًا، وتُعرض حالة التقدم بسهولة، ويوفَّر وقت البحث، ويسهل ضبط المخزون، ويتوحد فهم القواعد.", en:"<b>Benefits:</b> problems become visible to everyone so they're fixed immediately, progress status is easily displayed, search time is saved, inventory control becomes easier, and understanding of the rules is unified."}
+        ]},
+        {icon:"🗑️", heading:{ar:"حالة تطبيقية: فرز النفايات", en:"Case Study: Waste Sorting"}, points:[
+          {ar:"<b>الموقف:</b> رغم الترميز اللوني والتسمية والتعليمات، قد يفشل فرز النفايات. الأسباب المحتملة: ضعف المعرفة، وضعف الالتزام، وإهمال القواعد.", en:"<b>The situation:</b> despite color coding, labeling, and instructions, waste sorting can still fail. Potential causes: weak knowledge, weak commitment, and disregard for the rules."},
+          {ar:"<b>التحسين المقترح:</b> تدريب الطاقم الطبي وغير الطبي، وبناء ذهنية إيجابية والتزام، وترميز مناطق الفصل بوضوح، ومشاركة المعلومة، وآلية متابعة مستمرة.", en:"<b>Suggested improvement:</b> training clinical and non-clinical staff, building a positive mindset and commitment, clearly coding the segregation areas, sharing information, and establishing an ongoing follow-up mechanism."},
+          {ar:"<b>الدرس المنهجي:</b> هذه الحالة تثبت أن الأدوات البصرية (ترميز، تسمية) شرط ضروري لكن غير كافٍ وحده؛ فإدارة مرئية ناجحة تحتاج أيضًا إلى المعرفة والالتزام والمتابعة — وهذا يربط مباشرة بشرطَي الإدارة المرئية الأساسيين: قواعد متفق عليها، ومعرفة الجميع بها.", en:"<b>Methodological lesson:</b> this case proves that visual tools (coding, labeling) are a necessary but not sufficient condition on their own; successful visual management also requires knowledge, commitment, and follow-up — directly linking back to visual management's two basic conditions: agreed-upon rules, and everyone knowing them."}
+        ]}
+      ]
+    }
+  ],
+  reviewBank: {
+    tf: [
+      {ar:"وفق منهج Lean، يمكن إزالة الهدر بالكامل، بينما التباين (Variation) لا يمكن إزالته بالكامل لكن يمكن تقليله كثيرًا.", en:"Per Lean methodology, waste can be fully eliminated, while variation cannot be fully eliminated but can be substantially reduced.", a:true, expAr:"صحيح.", expEn:"True."},
+      {ar:"في التمرين الحسابي على رحلة المريض، كانت نسبة الوقت المضيف للقيمة نحو 80% من إجمالي زمن الزيارة.", en:"In the patient-journey calculation exercise, the value-added time percentage was about 80% of the total visit duration.", a:false, expAr:"خطأ — الوقت المضيف للقيمة كان 25 دقيقة فقط من أصل 203 دقائق، أي نحو 12%، والباقي انتظار بين الخطوات.", expEn:"False — value-added time was only 25 minutes out of 203, about 12%, with the rest being waiting between steps."},
+      {ar:"يُعدّ الإنتاج الزائد (Overproduction) من أنواع الهدر التي قد تكون الأسوأ لأنه يغذي بقية أنواع الهدر الأخرى.", en:"Overproduction is considered one of the worst waste types because it feeds the other waste types.", a:true, expAr:"صحيح.", expEn:"True."},
+      {ar:"في منهجية 5S، خطوة S2 (Set / تنظيم) تعني بالدرجة الأولى تجميل المكان بصريًا بصرف النظر عن سير العمل.", en:"In the 5S methodology, step S2 (Set) primarily means visually decorating the place regardless of workflow.", a:false, expAr:"خطأ — S2 ليست تجميلًا، بل التفكير في سير العمل، باتفاق الزملاء على أين وكيف يُرتَّب الضروري.", expEn:"False — S2 isn't decoration; it's about thinking through the workflow, with colleagues agreeing on where and how necessary items are arranged."},
+      {ar:"وفق تصنيف ABC لتكرار الاستخدام في 5S، العنصر المستخدم يوميًّا (فئة A) يُحفظ في موقع بعيد لتوفير المساحة القريبة.", en:"Per the ABC usage-frequency classification in 5S, a daily-used item (category A) is stored in a distant location to save nearby space.", a:false, expAr:"خطأ — العنصر من فئة A (يُستخدم يوميًّا) يُحفظ في متناول اليد، بينما يُحفظ بعيدًا ما يُستخدم شهريًّا أو ربع سنويًّا (فئة C).", expEn:"False — a category A item (daily use) is kept within arm's reach, while items used monthly or quarterly (category C) are stored far away."},
+      {ar:"سلسلة الإدارة المرئية تبدأ بالرؤية وتنتهي بالتصرف (حل المشكلة)، مرورًا بالإدراك والحكم والتواصل.", en:"The visual-management chain begins with Seeing and ends with Acting (solving the problem), passing through Perceiving, Judging, and Communicating.", a:true, expAr:"صحيح.", expEn:"True."}
+    ],
+    mcq: [
+      {ar:"ما الحرف الذي يرمز في TIMWOOD إلى الهدر الناتج عن 'إنتاج أكثر مما تحتاجه الخطوة التالية'؟", en:"Which TIMWOOD letter represents the waste from 'producing more than the next step needs'?",
+       optionsAr:["W (الانتظار)","O (الإنتاج الزائد)","D (العيوب)","I (المخزون)"], optionsEn:["W (Waiting)","O (Overproduction)","D (Defects)","I (Inventory)"],
+       correct:1, expAr:"O يرمز إلى الإنتاج الزائد (Overproduction): إنتاج أكثر مما تحتاجه الخطوة التالية، مثل طلب تحاليل روتينية لا يُنظر فيها.", expEn:"O stands for Overproduction: producing more than the next step needs, such as ordering routine tests no one reviews."},
+      {ar:"ما الهدران الإضافيان اللذان أضافهما الملف إلى السبعة المعروفة (TIMWOOD)؟", en:"What two additional wastes does the material add to the seven known TIMWOOD wastes?",
+       optionsAr:["السرعة الزائدة والبطء","عدم استثمار المواهب وغياب السلامة","التكلفة الزائدة والربح المنخفض","الإنتاج الناقص والجودة العالية"], optionsEn:["Excess speed and slowness","Under-use of talent and lack of safety","Excess cost and low profit","Underproduction and high quality"],
+       correct:1, expAr:"الهدران الإضافيان هما عدم استثمار المواهب (Under-use of Talent) وغياب السلامة (Lack of Safety).", expEn:"The two additional wastes are Under-use of Talent and Lack of Safety."},
+      {ar:"ما الأداة التي تُستخدم عند الخلاف حول ضرورة عنصر معين في خطوة الفرز (S1)؟", en:"What tool is used when there's disagreement over whether an item is necessary during the Sort step (S1)?",
+       optionsAr:["ركن 5S","البطاقة الحمراء (Red Tag)","المحور X-Y","اللوحات الإرشادية"], optionsEn:["The 5S Corner","The Red Tag","The X-Y Axis","Signboards"],
+       correct:1, expAr:"البطاقة الحمراء تُعلَّق على العنصر المتنازع عليه، فإن لم يُستخدم خلال مدة محددة (شهر إلى ثلاثة أشهر بحسب قرار الفريق) يُعدّ غير ضروري.", expEn:"The Red Tag is attached to the disputed item; if unused within a set period (one to three months per the team's decision), it's deemed unnecessary."},
+      {ar:"أي خطوة من 5S تتضمن 'توحيد S1 إلى S3 في كل المنشأة بسياسات وإجراءات وقوائم مرور'؟", en:"Which 5S step involves 'unifying S1–S3 across the whole organization via policies, procedures, and checklists'?",
+       optionsAr:["S2 (Set)","S3 (Shine)","S4 (Standardize)","S5 (Sustain)"], optionsEn:["S2 (Set)","S3 (Shine)","S4 (Standardize)","S5 (Sustain)"],
+       correct:2, expAr:"S4 (تنميط/Standardize) توحّد الخطوات السابقة في كل المنشأة بسياسات وإجراءات وقوائم مرور وتعليمات تشغيل.", expEn:"S4 (Standardize) unifies the earlier steps across the whole organization through policies, procedures, checklists, and operating instructions."},
+      {ar:"في حالة 'فرز النفايات'، ما الدرس المنهجي الأهم الذي تكشفه رغم وجود الترميز اللوني والتسمية؟", en:"In the 'Waste Sorting' case, what is the most important methodological lesson it reveals despite color coding and labeling being in place?",
+       optionsAr:["الأدوات البصرية وحدها كافية دائمًا لنجاح الإدارة المرئية","الأدوات البصرية ضرورية لكن غير كافية وحدها؛ تحتاج معرفة والتزامًا ومتابعة","لا حاجة للترميز اللوني إن وُجد تدريب كافٍ","المشكلة غالبًا في تصميم الألوان نفسها"], optionsEn:["Visual tools alone are always sufficient for successful visual management","Visual tools are necessary but not sufficient alone; knowledge, commitment, and follow-up are also needed","Color coding is unnecessary if training is sufficient","The problem usually lies in the color design itself"],
+       correct:1, expAr:"الحالة تثبت أن الأدوات البصرية شرط ضروري لكن غير كافٍ، وأن نجاح الإدارة المرئية يتطلب أيضًا معرفة والتزامًا وآلية متابعة.", expEn:"The case proves visual tools are necessary but not sufficient, and that successful visual management also requires knowledge, commitment, and a follow-up mechanism."},
+      {ar:"وفق التمرين الحسابي، أين تكمن المشكلة الأكبر في رحلة المريض المدروسة؟", en:"Per the calculation exercise, where does the biggest problem lie in the studied patient journey?",
+       optionsAr:["في بطء الكشف الطبي نفسه","في الفراغات (أوقات الانتظار) بين الخطوات","في عدد مرات سحب العينة","في تعقيد إجراءات صرف الدواء"], optionsEn:["In the slowness of the medical examination itself","In the gaps (waiting times) between steps","In the number of sample collections","In the complexity of medication dispensing procedures"],
+       correct:1, expAr:"الرسالة الجوهرية للتمرين أن المشكلة في الغالب في الفراغات بين الخطوات (175 دقيقة انتظار) لا في الخطوات المضيفة للقيمة نفسها (25 دقيقة فقط).", expEn:"The exercise's core message is that the problem usually lies in the gaps between steps (175 minutes of waiting), not in the value-added steps themselves (only 25 minutes)."}
+    ],
+    fill: [
+      {ar:"كلمة Lean تعني حرفيًّا 'بلا دهون'، أي بلا ______.", en:"The word Lean literally means 'without fat', i.e., without ______.", a:"هدر / waste"},
+      {ar:"الحرفان المتكرران في اختصار TIMWOOD يمثّلان نوعي هدر: الإنتاج الزائد (Overproduction) و______ (Over-processing).", en:"The repeated letter O in TIMWOOD represents two waste types: Overproduction and ______.", a:"الإفراط في المعالجة / Over-processing"},
+      {ar:"في 5S، الخطوة اليابانية Seiton وتعني بالعربية 'تنظيم' تقابل الحرف ______ في التسلسل الإنجليزي.", en:"In 5S, the Japanese step Seiton, meaning 'Set' in Arabic, corresponds to letter ______ in the English sequence.", a:"S2 / Set"},
+      {ar:"الفئة التي تُستخدم عناصرها يوميًّا أو عدة مرات في اليوم في تصنيف ABC، وتُحفظ في متناول اليد، تُسمى فئة ______.", en:"The category whose items are used daily or several times a day in the ABC classification, kept within arm's reach, is category ______.", a:"A"},
+      {ar:"سلسلة الإدارة المرئية تتكون من خمس حلقات: رؤية، إدراك، حكم، تواصل، و______.", en:"The visual-management chain consists of five links: See, Perceive, Judge, Communicate, and ______.", a:"تصرف (حل المشكلة) / Act (solving the problem)"},
+      {ar:"الشرطان البسيطان لنجاح الإدارة المرئية هما: وجود قواعد متفق عليها، وأن ______ يعرفها.", en:"The two simple conditions for successful visual management are: agreed-upon rules exist, and ______ knows them.", a:"الجميع / everyone"}
+    ],
+    short: [
+      {ar:"اشرح الفرق بين الهدر (Waste) والتباين (Variation) في منهج Lean، ولماذا يختلف أسلوب التعامل مع كل منهما.", en:"Explain the difference between Waste and Variation in Lean methodology, and why the approach to each differs.",
+       aAr:"الهدر يمكن إزالته بالكامل لأنه نشاط لا يضيف قيمة بالمطلق (كالانتظار غير الضروري)، بينما التباين لا يمكن إزالته بالكامل (فهو موجود في أي عملية) لكن يمكن تقليله كثيرًا عبر أدوات مثل مخططات SPC.",
+       aEn:"Waste can be fully eliminated because it's an activity that adds no value at all (like unnecessary waiting), while variation can never be fully eliminated (it exists in every process) but can be substantially reduced using tools such as SPC charts."},
+      {ar:"اذكر ثلاثة من أنواع الهدر السبعة (TIMWOOD) مع مثال لكل منها من بيئة المستشفى.", en:"Name three of the seven TIMWOOD waste types with a hospital-environment example for each.",
+       aAr:"مثال: النقل (نقل العينات يدويًّا بين مبنيين متباعدين)، الانتظار (مريض ينتظر نتيجة أو طبيبًا)، والعيوب (إعادة سحب عينة بسبب خطأ في الملصق) — أو أي ثلاثة أخرى من السبعة.",
+       aEn:"Example: Transportation (manually moving samples between distant buildings), Waiting (a patient waiting for a result or physician), and Defects (redrawing a sample due to a labeling error) — or any other three of the seven."},
+      {ar:"وفق التمرين الحسابي على رحلة المريض، احسب نسبة الوقت المضيف للقيمة، واشرح الرسالة العملية المستخلصة منها.", en:"Per the patient-journey calculation exercise, compute the value-added time percentage and explain its practical takeaway.",
+       aAr:"25 دقيقة مضيفة للقيمة من أصل 203 دقائق إجمالي الزيارة ≈ 12%. الرسالة: التحسين يجب أن يستهدف الفراغات (أوقات الانتظار) بين الخطوات، لا الخطوات المضيفة للقيمة نفسها، لأن معظم الوقت (175 دقيقة) يُهدَر في الانتظار.",
+       aEn:"25 value-added minutes out of 203 total visit minutes ≈ 12%. The takeaway: improvement should target the gaps (waiting times) between steps, not the value-added steps themselves, since most of the time (175 minutes) is wasted waiting."},
+      {ar:"اشرح مبدأ 'أرى المطلوب، أصل إليه بسهولة، أرجعه مكانه' في خطوة S2 من 5S، مع ذكر أداتين تدعمانه.", en:"Explain the 'Can see, Can take out, Can return' principle in 5S's S2 step, naming two tools supporting it.",
+       aAr:"المبدأ يعني أن لكل شيء مكانًا ثابتًا يسهل رؤيته والوصول إليه وإعادته إليه، لا مجرد ترتيب جمالي. من الأدوات الداعمة: التسمية (Labeling) والترميز اللوني (Color Coding)، أو تحديد الأماكن (Zone) والترقيم.",
+       aEn:"The principle means every item has a fixed place that's easy to see, reach, and return to — not merely aesthetic arrangement. Supporting tools include Labeling and Color Coding, or Zone marking and numbering."},
+      {ar:"ما الشرطان الأساسيان لنجاح الإدارة المرئية، ولماذا فشل فرز النفايات في الحالة التطبيقية رغم توفر الترميز اللوني؟", en:"What are the two basic conditions for successful visual management, and why did waste sorting fail in the case study despite color coding being in place?",
+       aAr:"الشرطان: وجود قواعد متفق عليها، وأن يعرفها الجميع. فشل الفرز رغم الترميز لأن المعرفة والالتزام لم يكونا كافيين — أي أن الأداة البصرية وحدها لا تكفي دون تدريب وذهنية إيجابية وآلية متابعة.",
+       aEn:"The two conditions: agreed-upon rules exist, and everyone knows them. Sorting failed despite the coding because knowledge and commitment weren't sufficient — meaning the visual tool alone isn't enough without training, a positive mindset, and a follow-up mechanism."},
+      {ar:"لماذا يُعدّ الإنتاج الزائد (Overproduction) من أخطر أنواع الهدر وفق الملف؟", en:"Why is Overproduction considered one of the most dangerous waste types per the material?",
+       aAr:"لأنه يغذي بقية أنواع الهدر الأخرى: فهو يولّد مخزونًا زائدًا يحتاج تخزينًا ونقلًا وحركة إضافية، وقد يحتاج لاحقًا معالجة أو تصحيحًا، فيتضاعف أثره عبر سلسلة الهدر كاملة بدل أن يبقى معزولًا.",
+       aEn:"Because it feeds the other waste types: it generates excess inventory requiring storage, transportation, and extra motion, and may later need processing or correction, so its effect multiplies across the entire waste chain instead of staying isolated."}
+    ]
+  },
+  quizQuestions: [
+    {ar:"وفق منهج Lean، الهدر يمكن إزالته بالكامل، بينما التباين لا يمكن إزالته بالكامل لكن يمكن تقليله كثيرًا.", en:"Per Lean methodology, waste can be fully eliminated, while variation cannot be fully eliminated but can be substantially reduced.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"في التمرين الحسابي على رحلة المريض، كانت نسبة الوقت المضيف للقيمة نحو 12% فقط من إجمالي زمن الزيارة.", en:"In the patient-journey calculation exercise, value-added time was only about 12% of the total visit duration.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"ما الحرف في TIMWOOD الذي يمثّل هدر 'الحركة غير الضرورية للأشخاص والمعدات'؟", en:"Which TIMWOOD letter represents the waste of 'unnecessary movement of people and equipment'?", optionsAr:["T (النقل)","M (الحركة)","W (الانتظار)","D (العيوب)"], optionsEn:["T (Transportation)","M (Motion)","W (Waiting)","D (Defects)"], correct:1},
+    {ar:"الإنتاج الزائد (Overproduction) قد يكون أسوأ أنواع الهدر لأنه يغذي بقية الأنواع الأخرى.", en:"Overproduction may be the worst waste type because it feeds the other waste types.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"في 5S، خطوة S1 (Sort / تصنيف) تعني توحيد السياسات والإجراءات في كل المنشأة.", en:"In 5S, the S1 (Sort) step means unifying policies and procedures across the whole organization.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"عنصر يُستخدم يوميًّا (فئة A في تصنيف ABC) يُحفظ في متناول اليد وفق مبادئ 5S.", en:"An item used daily (category A in the ABC classification) is kept within arm's reach per 5S principles.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"البطاقة الحمراء (Red Tag) تُستخدم لتحديد الضروري من غيره عند الخلاف حول عنصر معين في خطوة الفرز.", en:"The Red Tag is used to determine what's necessary versus unnecessary when there's disagreement over an item during the Sort step.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0},
+    {ar:"سلسلة الإدارة المرئية تبدأ بالتصرف (حل المشكلة) وتنتهي بالرؤية.", en:"The visual-management chain begins with Acting (solving the problem) and ends with Seeing.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"في حالة فرز النفايات، أثبتت الحالة أن الترميز اللوني وحده كافٍ دائمًا لنجاح الفرز دون حاجة لتدريب أو متابعة.", en:"In the waste-sorting case, the case proved that color coding alone is always sufficient for successful sorting without any need for training or follow-up.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:1},
+    {ar:"القيمة في منهج Lean يحددها المريض لا المنشأة، وهو مبدأ أساسي يسبق أي محاولة لتحسين عملية.", en:"In Lean methodology, value is defined by the patient, not the organization — a fundamental principle preceding any process-improvement attempt.", optionsAr:["صواب","خطأ"], optionsEn:["True","False"], correct:0}
   ]
 }
 
